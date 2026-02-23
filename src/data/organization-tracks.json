@@ -1,0 +1,768 @@
+[
+  {
+    "id": "healthcare-provider",
+    "type_en": "OSH Healthcare Service Providers",
+    "type_ar": "المنشآت الصحية المزودة لخدمات ومنتجات طب العمل",
+    "icon": "Stethoscope",
+    "category": "healthcare",
+    "concerned_establishment_en": "Ministry of Health, CBAHI, Saudi Commission for Health Specialties, Public Health Authority, General Organization for Social Insurance, Council of Health Insurance",
+    "concerned_establishment_ar": "وزارة الصحة، المركز السعودي لاعتماد المنشآت الصحية، الهيئة السعودية للتخصصات الصحية، هيئة الصحة العامة، المؤسسة العامة للتأمينات الاجتماعية، مجلس الضمان الصحي",
+    "activity_codes": [
+      { "code": "869052", "title_en": "Pre-employment and periodic medical examination", "title_ar": "الفحص الطبي قبل التوظيف والفحص الدوري" },
+      { "code": "869053", "title_en": "Workplace addiction testing services", "title_ar": "خدمات فحص الإدمان في بيئة العمل" },
+      { "code": "869054", "title_en": "Workplace mental health services", "title_ar": "خدمات الصحة النفسية في بيئة العمل" },
+      { "code": "869038", "title_en": "Medical rehabilitation services", "title_ar": "خدمات التأهيل الطبي" },
+      { "code": "869055", "title_en": "Workplace disease prevention programs", "title_ar": "برامج الوقاية من الأمراض في بيئة العمل" },
+      { "code": "869056", "title_en": "Health awareness and education programs", "title_ar": "برامج التوعية والتثقيف الصحي" }
+    ],
+    "requirements_en": [
+      "Valid license from the Ministry of Health or Public Health Authority",
+      "Registration of the medical kawader with the Saudi Commission for Health Specialties",
+      "Registration on the Council platform",
+      "Payment of service fee within 30 days"
+    ],
+    "requirements_ar": [
+      "ترخيص ساري من وزارة الصحة أو هيئة الصحة العامة",
+      "تسجيل الكوادر الطبية لدى الهيئة السعودية للتخصصات الصحية",
+      "التسجيل في منصة المجلس",
+      "سداد رسوم الخدمة خلال 30 يوماً"
+    ],
+    "privileges_en": [
+      "Pre-employment and periodic medical examinations",
+      "Conducting addiction tests for workers",
+      "Providing mental health services for workers",
+      "Medical rehabilitation programs for workers",
+      "Disease prevention programs in the workplace",
+      "Health awareness and education programs"
+    ],
+    "privileges_ar": [
+      "الفحوصات الطبية قبل التوظيف والدورية",
+      "إجراء فحوصات الإدمان للعمال",
+      "تقديم خدمات الصحة النفسية للعمال",
+      "برامج التأهيل الطبي للعمال",
+      "برامج الوقاية من الأمراض في بيئة العمل",
+      "برامج التوعية والتثقيف الصحي"
+    ],
+    "related_job_titles_en": ["Occupational Physician", "Occupational Nurse"],
+    "related_job_titles_ar": ["طبيب مهني", "ممرض مهني"],
+    "related_authorities_en": "Ministry of Health, CBAHI, Saudi Commission for Health Specialties, Public Health Authority, General Organization for Social Insurance, Council of Health Insurance",
+    "related_authorities_ar": "وزارة الصحة، المركز السعودي لاعتماد المنشآت الصحية، الهيئة السعودية للتخصصات الصحية، هيئة الصحة العامة، المؤسسة العامة للتأمينات الاجتماعية، مجلس الضمان الصحي",
+    "fees": "2,500 SAR",
+    "fee_amount": 2500,
+    "validity_years": 3,
+    "notes_en": "Healthcare service providers must maintain continuous compliance with OSH standards and hold valid licenses from the Ministry of Health.",
+    "notes_ar": "يجب على مقدمي الخدمات الصحية الحفاظ على الامتثال المستمر لمعايير السلامة والصحة المهنية والحصول على تراخيص سارية من وزارة الصحة.",
+    "is_active": true,
+    "required_documents": [
+      {
+        "id": "cr_certificate",
+        "type_en": "Commercial Registration (CR) Certificate",
+        "type_ar": "شهادة السجل التجاري",
+        "description_en": "Valid CR certificate from Ministry of Commerce",
+        "description_ar": "شهادة سجل تجاري سارية من وزارة التجارة",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "cbahi_certificate",
+        "type_en": "CBAHI Accreditation Certificate",
+        "type_ar": "شهادة اعتماد المركز السعودي لاعتماد المنشآت الصحية",
+        "description_en": "Valid CBAHI accreditation for healthcare facilities",
+        "description_ar": "شهادة اعتماد سارية من المركز السعودي لاعتماد المنشآت الصحية",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "moh_license",
+        "type_en": "Ministry of Health License",
+        "type_ar": "ترخيص وزارة الصحة",
+        "description_en": "Valid license from Ministry of Health",
+        "description_ar": "ترخيص ساري من وزارة الصحة",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "organization_logo",
+        "type_en": "Organization Logo",
+        "type_ar": "شعار المنشأة",
+        "description_en": "High-resolution logo for certificate (optional)",
+        "description_ar": "شعار عالي الدقة للشهادة (اختياري)",
+        "is_required": false,
+        "allowed_formats": ["png", "jpg", "jpeg"],
+        "max_size_mb": 2
+      }
+    ]
+  },
+  {
+    "id": "laboratories-testing",
+    "type_en": "OSH Laboratories & Testing Service Providers",
+    "type_ar": "المختبرات والمعامل المزودة لخدمات ومنتجات ذات الصلة بالسلامة والصحة المهنية",
+    "icon": "FlaskConical",
+    "category": "laboratories",
+    "concerned_establishment_en": "Ministry of Health, Ministry of Commerce, Ministry of Industry, CBAHI, SASO",
+    "concerned_establishment_ar": "وزارة الصحة، وزارة التجارة، وزارة الصناعة، المركز السعودي لاعتماد المنشآت الصحية، هيئة المواصفات والمقاييس",
+    "activity_codes": [
+      { "code": "869015", "title_en": "Medical laboratories", "title_ar": "المختبرات الطبية" },
+      { "code": "712036", "title_en": "Measurement, calibration, and verification laboratories", "title_ar": "مختبرات القياس والمعايرة والتحقق" },
+      { "code": "712052", "title_en": "General materials laboratories", "title_ar": "مختبرات المواد العامة" },
+      { "code": "712053", "title_en": "Mechanical and metallic products laboratories", "title_ar": "مختبرات المنتجات الميكانيكية والمعدنية" }
+    ],
+    "requirements_en": [
+      "Accreditation from SASO",
+      "Accreditation and licensing of technical kawader specialized in OSH",
+      "Registration on the Council platform",
+      "Payment of service fee within 30 days"
+    ],
+    "requirements_ar": [
+      "اعتماد من هيئة المواصفات والمقاييس",
+      "اعتماد وترخيص الكوادر الفنية المتخصصة في السلامة والصحة المهنية",
+      "التسجيل في منصة المجلس",
+      "سداد رسوم الخدمة خلال 30 يوماً"
+    ],
+    "privileges_en": [
+      "Sampling and analysis of work environment (noise, lighting, ventilation)",
+      "Testing and generating product safety reports"
+    ],
+    "privileges_ar": [
+      "أخذ العينات وتحليل بيئة العمل (الضوضاء، الإضاءة، التهوية)",
+      "الاختبار وإصدار تقارير سلامة المنتجات"
+    ],
+    "related_job_titles_en": ["Occupational Physician", "OSH Engineer", "OSH Technician"],
+    "related_job_titles_ar": ["طبيب مهني", "مهندس سلامة وصحة مهنية", "فني سلامة وصحة مهنية"],
+    "related_authorities_en": "Ministry of Health, Ministry of Commerce, Ministry of Industry, CBAHI, SASO",
+    "related_authorities_ar": "وزارة الصحة، وزارة التجارة، وزارة الصناعة، المركز السعودي لاعتماد المنشآت الصحية، هيئة المواصفات والمقاييس",
+    "fees": "3,000 SAR",
+    "fee_amount": 3000,
+    "validity_years": 3,
+    "notes_en": "Laboratories must maintain SASO accreditation and employ accredited OSH kawader.",
+    "notes_ar": "يجب على المختبرات الحفاظ على اعتماد هيئة المواصفات والمقاييس وتوظيف كوادر سلامة وصحة مهنية معتمدة.",
+    "is_active": true,
+    "required_documents": [
+      {
+        "id": "cr_certificate",
+        "type_en": "Commercial Registration (CR) Certificate",
+        "type_ar": "شهادة السجل التجاري",
+        "description_en": "Valid CR certificate from Ministry of Commerce",
+        "description_ar": "شهادة سجل تجاري سارية من وزارة التجارة",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "saso_accreditation",
+        "type_en": "SASO Accreditation Certificate",
+        "type_ar": "شهادة اعتماد هيئة المواصفات والمقاييس",
+        "description_en": "Valid accreditation certificate from SASO",
+        "description_ar": "شهادة اعتماد سارية من هيئة المواصفات والمقاييس",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "organization_logo",
+        "type_en": "Organization Logo",
+        "type_ar": "شعار المنشأة",
+        "description_en": "High-resolution logo for certificate (optional)",
+        "description_ar": "شعار عالي الدقة للشهادة (اختياري)",
+        "is_required": false,
+        "allowed_formats": ["png", "jpg", "jpeg"],
+        "max_size_mb": 2
+      }
+    ]
+  },
+  {
+    "id": "consulting-services",
+    "type_en": "OSH Consulting Service Providers",
+    "type_ar": "المنشآت الاستشارية و مكاتب الدراسات المتخصصة في السلامة والصحة المهنية",
+    "icon": "Briefcase",
+    "category": "consulting",
+    "concerned_establishment_en": "Ministry of Commerce, Ministry of Human Resources, Saudi Contractors Authority",
+    "concerned_establishment_ar": "وزارة التجارة، وزارة الموارد البشرية، هيئة المقاولين السعودية",
+    "activity_codes": [
+      { "code": "711011", "title_en": "Engineering consulting services", "title_ar": "خدمات الاستشارات الهندسية" },
+      { "code": "711034", "title_en": "Environmental impact studies", "title_ar": "دراسات الأثر البيئي" },
+      { "code": "711037", "title_en": "Safety and fire protection studies", "title_ar": "دراسات السلامة والحماية من الحريق" },
+      { "code": "749058", "title_en": "Occupational safety consulting services", "title_ar": "خدمات استشارات السلامة المهنية" },
+      { "code": "749073", "title_en": "Industrial safety consulting", "title_ar": "استشارات السلامة الصناعية" },
+      { "code": "711012", "title_en": "Technical consulting services", "title_ar": "خدمات الاستشارات الفنية" },
+      { "code": "711032", "title_en": "Specialized studies offices", "title_ar": "مكاتب الدراسات المتخصصة" }
+    ],
+    "requirements_en": [
+      "Valid commercial registration with OSH consulting activity",
+      "OSH consulting kawader accredited by NCOSH",
+      "Registration on the Council platform",
+      "Payment of service fee within 30 days"
+    ],
+    "requirements_ar": [
+      "سجل تجاري ساري بنشاط استشارات السلامة والصحة المهنية",
+      "كوادر استشارات السلامة والصحة المهنية معتمدة من المجلس",
+      "التسجيل في منصة المجلس",
+      "سداد رسوم الخدمة خلال 30 يوماً"
+    ],
+    "privileges_en": [
+      "Provide OSH consulting services to organizations",
+      "Conduct risk assessments and safety audits",
+      "Develop OSH management systems",
+      "Eligibility to bid on government OSH contracts"
+    ],
+    "privileges_ar": [
+      "تقديم خدمات استشارات السلامة والصحة المهنية للمنشآت",
+      "إجراء تقييمات المخاطر وعمليات التدقيق على السلامة",
+      "تطوير أنظمة إدارة السلامة والصحة المهنية",
+      "الأهلية للمناقصات الحكومية في مجال السلامة والصحة المهنية"
+    ],
+    "related_job_titles_en": ["OSH Expert", "OSH Consultant", "OSH Advisor", "OSH Engineer", "OSH Supervisor", "OSH MS Auditor", "OSH Inspector", "Ergonomic Specialist", "Loss Evaluator"],
+    "related_job_titles_ar": ["خبير سلامة وصحة مهنية", "استشاري سلامة وصحة مهنية", "مستشار سلامة وصحة مهنية", "مهندس سلامة وصحة مهنية", "مشرف سلامة وصحة مهنية", "مدقق نظم إدارة السلامة والصحة المهنية", "مفتش سلامة وصحة مهنية", "أخصائي هندسة بشرية", "مقيّم خسائر"],
+    "related_authorities_en": "Ministry of Commerce, Ministry of Human Resources, Saudi Contractors Authority",
+    "related_authorities_ar": "وزارة التجارة، وزارة الموارد البشرية، هيئة المقاولين السعودية",
+    "fees": "3,500 SAR",
+    "fee_amount": 3500,
+    "validity_years": 3,
+    "notes_en": "Consulting firms must demonstrate active engagement in OSH consulting activities and maintain accredited professional kawader on staff.",
+    "notes_ar": "يجب على شركات الاستشارات إثبات المشاركة الفعالة في أنشطة استشارات السلامة والصحة المهنية والحفاظ على كوادر مهنية معتمدة.",
+    "is_active": true,
+    "required_documents": [
+      {
+        "id": "cr_certificate",
+        "type_en": "Commercial Registration (CR) Certificate",
+        "type_ar": "شهادة السجل التجاري",
+        "description_en": "Valid CR certificate from Ministry of Commerce",
+        "description_ar": "شهادة سجل تجاري سارية من وزارة التجارة",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "consulting_license",
+        "type_en": "OSH Consulting License",
+        "type_ar": "ترخيص استشارات السلامة والصحة المهنية",
+        "description_en": "Valid OSH consulting license or activity permit",
+        "description_ar": "ترخيص استشارات السلامة والصحة المهنية ساري أو تصريح النشاط",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "organization_logo",
+        "type_en": "Organization Logo",
+        "type_ar": "شعار المنشأة",
+        "description_en": "High-resolution logo for certificate (optional)",
+        "description_ar": "شعار عالي الدقة للشهادة (اختياري)",
+        "is_required": false,
+        "allowed_formats": ["png", "jpg", "jpeg"],
+        "max_size_mb": 2
+      }
+    ]
+  },
+  {
+    "id": "training-service-providers",
+    "type_en": "OSH Training Service Provider Organizations",
+    "type_ar": "المنشآت المقدمة لخدمات التدريب في السلامة والصحة المهنية",
+    "icon": "GraduationCap",
+    "category": "training",
+    "concerned_establishment_en": "Technical and Vocational Training Corporation, Ministry of Education, Human Resources Development Fund",
+    "concerned_establishment_ar": "المؤسسة العامة للتدريب التقني والمهني، وزارة التعليم، صندوق تنمية الموارد البشرية",
+    "activity_codes": [
+      { "code": "853040", "title_en": "Technical and vocational training institutes", "title_ar": "معاهد التدريب التقني والمهني" },
+      { "code": "854952", "title_en": "Professional training centers", "title_ar": "مراكز التدريب المهني" },
+      { "code": "854954", "title_en": "Specialized training programs", "title_ar": "برامج التدريب المتخصصة" }
+    ],
+    "requirements_en": [
+      "Valid commercial registration with training activity",
+      "TVTC license for training activities",
+      "Qualified OSH trainers accredited by NCOSH",
+      "Approved OSH curriculum aligned with NCOSH standards",
+      "Adequate training facilities and infrastructure",
+      "Quality assurance procedures for training delivery",
+      "Registration on the Council platform",
+      "Payment of service fee within 30 days"
+    ],
+    "requirements_ar": [
+      "سجل تجاري ساري بنشاط التدريب",
+      "ترخيص المؤسسة العامة للتدريب التقني والمهني",
+      "كوادر تدريب مؤهلة ومعتمدة من المجلس",
+      "منهج سلامة وصحة مهنية معتمد ومتوافق مع معايير المجلس",
+      "مرافق تدريبية ملائمة وبنية تحتية مناسبة",
+      "إجراءات ضمان الجودة لتقديم التدريب",
+      "التسجيل في منصة المجلس",
+      "سداد رسوم الخدمة خلال 30 يوماً"
+    ],
+    "privileges_en": [
+      "Authority to issue NCOSH-recognized training certificates",
+      "Inclusion in approved training providers list",
+      "Deliver in-person OSH training programs",
+      "Access to official curriculum and training materials"
+    ],
+    "privileges_ar": [
+      "صلاحية إصدار شهادات تدريب معترف بها من المجلس",
+      "الإدراج في قائمة مزودي التدريب المعتمدين",
+      "تقديم برامج تدريب السلامة والصحة المهنية الحضورية",
+      "الوصول للمناهج والمواد التدريبية الرسمية"
+    ],
+    "related_job_titles_en": ["OSH Trainer", "OSH Training Assessor", "OSH Training Program Designer"],
+    "related_job_titles_ar": ["مدرب سلامة وصحة مهنية", "مقيّم تدريب السلامة والصحة المهنية", "مصمم برامج تدريب السلامة والصحة المهنية"],
+    "related_authorities_en": "Technical and Vocational Training Corporation, Ministry of Education, Human Resources Development Fund",
+    "related_authorities_ar": "المؤسسة العامة للتدريب التقني والمهني، وزارة التعليم، صندوق تنمية الموارد البشرية",
+    "fees": "4,000 SAR",
+    "fee_amount": 4000,
+    "validity_years": 2,
+    "notes_en": "Training providers are subject to periodic quality audits. Curriculum must be updated to reflect latest NCOSH standards.",
+    "notes_ar": "تخضع مؤسسات التدريب لعمليات تدقيق جودة دورية. يجب تحديث المنهج ليعكس أحدث معايير المجلس.",
+    "is_active": true,
+    "dependency": null,
+    "required_documents": [
+      {
+        "id": "cr_certificate",
+        "type_en": "Commercial Registration (CR) Certificate",
+        "type_ar": "شهادة السجل التجاري",
+        "description_en": "Valid CR certificate from Ministry of Commerce",
+        "description_ar": "شهادة سجل تجاري سارية من وزارة التجارة",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "tvtc_license",
+        "type_en": "TVTC License",
+        "type_ar": "ترخيص المؤسسة العامة للتدريب التقني والمهني",
+        "description_en": "Valid training license from TVTC",
+        "description_ar": "ترخيص تدريب ساري من المؤسسة العامة للتدريب التقني والمهني",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "approved_curriculum",
+        "type_en": "Approved Curriculum",
+        "type_ar": "المنهج المعتمد",
+        "description_en": "OSH curriculum aligned with NCOSH standards",
+        "description_ar": "منهج السلامة والصحة المهنية المتوافق مع معايير المجلس",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 20
+      },
+      {
+        "id": "organization_logo",
+        "type_en": "Organization Logo",
+        "type_ar": "شعار المنشأة",
+        "description_en": "High-resolution logo for certificate (optional)",
+        "description_ar": "شعار عالي الدقة للشهادة (اختياري)",
+        "is_required": false,
+        "allowed_formats": ["png", "jpg", "jpeg"],
+        "max_size_mb": 2
+      }
+    ]
+  },
+  {
+    "id": "training-online-platforms",
+    "type_en": "OSH Training Service Provider Online Platforms",
+    "type_ar": "منصات التدريب الإلكتروني لمقدمي خدمات التدريب في السلامة والصحة المهنية",
+    "icon": "GraduationCap",
+    "category": "training",
+    "concerned_establishment_en": "Technical and Vocational Training Corporation, Ministry of Education, Human Resources Development Fund",
+    "concerned_establishment_ar": "المؤسسة العامة للتدريب التقني والمهني، وزارة التعليم، صندوق تنمية الموارد البشرية",
+    "activity_codes": [
+      { "code": "854955", "title_en": "E-training platforms", "title_ar": "منصات التدريب الإلكتروني" }
+    ],
+    "requirements_en": [
+      "Functional e-learning platform with course delivery capabilities",
+      "Learner tracking and assessment system",
+      "Identity verification mechanism for online learners",
+      "Digital quality assurance procedures",
+      "Registration on the Council platform",
+      "Payment of service fee within 30 days"
+    ],
+    "requirements_ar": [
+      "منصة تعلم إلكتروني فعالة مع قدرات تقديم الدورات",
+      "نظام تتبع وتقييم المتدربين",
+      "آلية التحقق من هوية المتدربين عن بُعد",
+      "إجراءات ضمان الجودة الرقمية",
+      "التسجيل في منصة المجلس",
+      "سداد رسوم الخدمة خلال 30 يوماً"
+    ],
+    "privileges_en": [
+      "Deliver OSH training programs online",
+      "Issue digital training certificates",
+      "Inclusion in approved online training platforms list"
+    ],
+    "privileges_ar": [
+      "تقديم برامج تدريب السلامة والصحة المهنية إلكترونياً",
+      "إصدار شهادات تدريب رقمية",
+      "الإدراج في قائمة منصات التدريب الإلكتروني المعتمدة"
+    ],
+    "related_job_titles_en": ["OSH Trainer (Online Platform)", "OSH Training Assessor", "OSH Training Program Designer"],
+    "related_job_titles_ar": ["مدرب سلامة وصحة مهنية (منصة إلكترونية)", "مقيّم تدريب السلامة والصحة المهنية", "مصمم برامج تدريب السلامة والصحة المهنية"],
+    "related_authorities_en": "Technical and Vocational Training Corporation, Ministry of Education, Human Resources Development Fund",
+    "related_authorities_ar": "المؤسسة العامة للتدريب التقني والمهني، وزارة التعليم، صندوق تنمية الموارد البشرية",
+    "fees": "3,000 SAR",
+    "fee_amount": 3000,
+    "validity_years": 2,
+    "notes_en": "Online platforms must maintain continuous compliance with digital quality standards. This track requires a valid OSH Training Service Provider Organizations accreditation.",
+    "notes_ar": "يجب على المنصات الإلكترونية الحفاظ على الامتثال المستمر لمعايير الجودة الرقمية. يتطلب هذا المسار اعتماد منشآت مقدمي خدمات التدريب في السلامة والصحة المهنية ساري.",
+    "is_active": true,
+    "dependency": {
+      "required_track_id": "training-service-providers",
+      "message_en": "To apply for OSH Training Service Provider Online Platforms, the organization must first obtain OSH Training Service Provider Organizations accreditation.",
+      "message_ar": "للتقدم على منصات التدريب الإلكتروني لمقدمي خدمات التدريب في السلامة والصحة المهنية، يجب أولًا الحصول على اعتماد منشآت مقدمي خدمات التدريب في السلامة والصحة المهنية."
+    },
+    "required_documents": [
+      {
+        "id": "cr_certificate",
+        "type_en": "Commercial Registration (CR) Certificate",
+        "type_ar": "شهادة السجل التجاري",
+        "description_en": "Valid CR certificate from Ministry of Commerce",
+        "description_ar": "شهادة سجل تجاري سارية من وزارة التجارة",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "platform_technical_docs",
+        "type_en": "Platform Technical Documentation",
+        "type_ar": "الوثائق التقنية للمنصة",
+        "description_en": "Technical documentation of the e-learning platform capabilities",
+        "description_ar": "الوثائق التقنية لقدرات منصة التعلم الإلكتروني",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 20
+      },
+      {
+        "id": "digital_security_compliance",
+        "type_en": "Digital Security Compliance Certificate",
+        "type_ar": "شهادة الامتثال للأمن الرقمي",
+        "description_en": "Certificate of compliance with digital security standards",
+        "description_ar": "شهادة الامتثال لمعايير الأمن الرقمي",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "organization_logo",
+        "type_en": "Organization Logo",
+        "type_ar": "شعار المنشأة",
+        "description_en": "High-resolution logo for certificate (optional)",
+        "description_ar": "شعار عالي الدقة للشهادة (اختياري)",
+        "is_required": false,
+        "allowed_formats": ["png", "jpg", "jpeg"],
+        "max_size_mb": 2
+      }
+    ]
+  },
+  {
+    "id": "manufacturing",
+    "type_en": "OSH Manufacturing Service Providers",
+    "type_ar": "المنشآت المصنعة لمعدات وأدوات السلامة",
+    "icon": "Factory",
+    "category": "manufacturing",
+    "concerned_establishment_en": "Ministry of Industry, Ministry of Municipal Affairs, SASO, High Commission for Industrial Security, MODON",
+    "concerned_establishment_ar": "وزارة الصناعة، وزارة الشؤون البلدية، هيئة المواصفات والمقاييس، الهيئة العليا للأمن الصناعي، مدن",
+    "activity_codes": [
+      { "code": "281962", "title_en": "Manufacturing of fire extinguishing equipment", "title_ar": "تصنيع معدات إطفاء الحريق" },
+      { "code": "329065", "title_en": "Manufacturing of metal helmets and personal safety equipment", "title_ar": "تصنيع الخوذات المعدنية ومعدات السلامة الشخصية" },
+      { "code": "329081", "title_en": "Manufacturing of plastic safety equipment", "title_ar": "تصنيع معدات السلامة البلاستيكية" }
+    ],
+    "requirements_en": [
+      "Valid manufacturing license from Ministry of Industry",
+      "Quality Mark license from SASO",
+      "License from High Commission for Industrial Security/MODON",
+      "OSH team accredited by NCOSH per localization requirements",
+      "Registration on the Council platform",
+      "Payment of service fee within 30 days"
+    ],
+    "requirements_ar": [
+      "ترخيص تصنيع ساري من وزارة الصناعة",
+      "ترخيص علامة الجودة من هيئة المواصفات والمقاييس",
+      "ترخيص من الهيئة العليا للأمن الصناعي/مدن",
+      "فريق سلامة وصحة مهنية معتمد من المجلس وفق متطلبات التوطين",
+      "التسجيل في منصة المجلس",
+      "سداد رسوم الخدمة خلال 30 يوماً"
+    ],
+    "privileges_en": [
+      "Manufacture safety equipment (fire extinguishers, PPE, guidance signs, spare parts)",
+      "Eligibility to apply for Services Track"
+    ],
+    "privileges_ar": [
+      "تصنيع معدات السلامة (طفايات الحريق، معدات الحماية الشخصية، لوحات الإرشاد، قطع الغيار)",
+      "الأهلية للتقدم لمسار الخدمات"
+    ],
+    "related_job_titles_en": ["OSH Engineer", "OSH Supervisor", "OSH Technician", "Ergonomic Specialist"],
+    "related_job_titles_ar": ["مهندس سلامة وصحة مهنية", "مشرف سلامة وصحة مهنية", "فني سلامة وصحة مهنية", "أخصائي هندسة بشرية"],
+    "related_authorities_en": "Ministry of Industry, Ministry of Municipal Affairs, SASO, High Commission for Industrial Security, MODON",
+    "related_authorities_ar": "وزارة الصناعة، وزارة الشؤون البلدية، هيئة المواصفات والمقاييس، الهيئة العليا للأمن الصناعي، مدن",
+    "fees": "3,500 SAR",
+    "fee_amount": 3500,
+    "validity_years": 3,
+    "notes_en": "Manufacturing organizations must maintain valid licenses from Ministry of Industry and SASO Quality Mark.",
+    "notes_ar": "يجب على منشآت التصنيع الحفاظ على تراخيص سارية من وزارة الصناعة وعلامة الجودة من هيئة المواصفات والمقاييس.",
+    "is_active": true,
+    "required_documents": [
+      {
+        "id": "cr_certificate",
+        "type_en": "Commercial Registration (CR) Certificate",
+        "type_ar": "شهادة السجل التجاري",
+        "description_en": "Valid CR certificate from Ministry of Commerce",
+        "description_ar": "شهادة سجل تجاري سارية من وزارة التجارة",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "moi_license",
+        "type_en": "Ministry of Industry License",
+        "type_ar": "ترخيص وزارة الصناعة",
+        "description_en": "Valid manufacturing license from Ministry of Industry",
+        "description_ar": "ترخيص تصنيع ساري من وزارة الصناعة",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "saso_quality_mark",
+        "type_en": "SASO Quality Mark Certificate",
+        "type_ar": "شهادة علامة الجودة من هيئة المواصفات والمقاييس",
+        "description_en": "Valid Quality Mark license from SASO",
+        "description_ar": "ترخيص علامة الجودة ساري من هيئة المواصفات والمقاييس",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "organization_logo",
+        "type_en": "Organization Logo",
+        "type_ar": "شعار المنشأة",
+        "description_en": "High-resolution logo for certificate (optional)",
+        "description_ar": "شعار عالي الدقة للشهادة (اختياري)",
+        "is_required": false,
+        "allowed_formats": ["png", "jpg", "jpeg"],
+        "max_size_mb": 2
+      }
+    ]
+  },
+  {
+    "id": "equipment-suppliers",
+    "type_en": "OSH Equipment & Tools Suppliers",
+    "type_ar": "موردو معدات وأدوات السلامة",
+    "icon": "Package",
+    "category": "suppliers",
+    "concerned_establishment_en": "Ministry of Commerce, SASO",
+    "concerned_establishment_ar": "وزارة التجارة، هيئة المواصفات والمقاييس",
+    "activity_codes": [
+      { "code": "465963", "title_en": "Wholesale of fire prevention equipment", "title_ar": "تجارة الجملة لمعدات الوقاية من الحريق" },
+      { "code": "475980", "title_en": "Retail of safety and firefighting equipment", "title_ar": "تجارة التجزئة لمعدات السلامة والإطفاء" },
+      { "code": "477333", "title_en": "Retail of fire prevention devices", "title_ar": "تجارة التجزئة لأجهزة الوقاية من الحريق" },
+      { "code": "465935", "title_en": "Wholesale of traffic safety devices", "title_ar": "تجارة الجملة لأجهزة السلامة المرورية" },
+      { "code": "477355", "title_en": "Retail of traffic safety devices", "title_ar": "تجارة التجزئة لأجهزة السلامة المرورية" }
+    ],
+    "requirements_en": [
+      "Valid commercial registration including safety equipment sales",
+      "Quality Mark license from SASO",
+      "OSH team accredited by NCOSH",
+      "Registration on the Council platform",
+      "Payment of service fee within 30 days"
+    ],
+    "requirements_ar": [
+      "سجل تجاري ساري يتضمن بيع معدات السلامة",
+      "ترخيص علامة الجودة من هيئة المواصفات والمقاييس",
+      "فريق سلامة وصحة مهنية معتمد من المجلس",
+      "التسجيل في منصة المجلس",
+      "سداد رسوم الخدمة خلال 30 يوماً"
+    ],
+    "privileges_en": [
+      "Supply safety equipment and tools (fire extinguishers, PPE, signs, detectors, spare parts)",
+      "Eligibility to apply for Services Track"
+    ],
+    "privileges_ar": [
+      "توريد معدات وأدوات السلامة (طفايات الحريق، معدات الحماية الشخصية، اللوحات، أجهزة الكشف، قطع الغيار)",
+      "الأهلية للتقدم لمسار الخدمات"
+    ],
+    "related_job_titles_en": ["OSH Technician"],
+    "related_job_titles_ar": ["فني سلامة وصحة مهنية"],
+    "related_authorities_en": "Ministry of Commerce, SASO",
+    "related_authorities_ar": "وزارة التجارة، هيئة المواصفات والمقاييس",
+    "fees": "2,500 SAR",
+    "fee_amount": 2500,
+    "validity_years": 3,
+    "notes_en": "Suppliers must maintain valid commercial registration and SASO Quality Mark license.",
+    "notes_ar": "يجب على الموردين الحفاظ على سجل تجاري ساري وترخيص علامة الجودة من هيئة المواصفات والمقاييس.",
+    "is_active": true,
+    "required_documents": [
+      {
+        "id": "cr_certificate",
+        "type_en": "Commercial Registration (CR) Certificate",
+        "type_ar": "شهادة السجل التجاري",
+        "description_en": "Valid CR certificate from Ministry of Commerce",
+        "description_ar": "شهادة سجل تجاري سارية من وزارة التجارة",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "saso_quality_mark",
+        "type_en": "SASO Quality Mark Certificate",
+        "type_ar": "شهادة علامة الجودة من هيئة المواصفات والمقاييس",
+        "description_en": "Valid Quality Mark license from SASO",
+        "description_ar": "ترخيص علامة الجودة ساري من هيئة المواصفات والمقاييس",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "organization_logo",
+        "type_en": "Organization Logo",
+        "type_ar": "شعار المنشأة",
+        "description_en": "High-resolution logo for certificate (optional)",
+        "description_ar": "شعار عالي الدقة للشهادة (اختياري)",
+        "is_required": false,
+        "allowed_formats": ["png", "jpg", "jpeg"],
+        "max_size_mb": 2
+      }
+    ]
+  },
+  {
+    "id": "maintenance-inspection",
+    "type_en": "OSH Maintenance & Inspection Organizations",
+    "type_ar": "منشآت الصيانة والتفتيش على الأنظمة ذات الصلة بالسلامة والصحة المهنية",
+    "icon": "Wrench",
+    "category": "maintenance",
+    "concerned_establishment_en": "Ministry of Industry, SASO, High Commission for Industrial Security, MODON",
+    "concerned_establishment_ar": "وزارة الصناعة، هيئة المواصفات والمقاييس، الهيئة العليا للأمن الصناعي، مدن",
+    "activity_codes": [
+      { "code": "432132", "title_en": "Installation and maintenance of fire alarm equipment", "title_ar": "تركيب وصيانة معدات إنذار الحريق" },
+      { "code": "432961", "title_en": "Installation and maintenance of civil defense equipment", "title_ar": "تركيب وصيانة معدات الدفاع المدني" },
+      { "code": "432963", "title_en": "Installation and maintenance of firefighting equipment", "title_ar": "تركيب وصيانة معدات الإطفاء" },
+      { "code": "331253", "title_en": "Maintenance and refilling of fire extinguishers", "title_ar": "صيانة وإعادة تعبئة طفايات الحريق" },
+      { "code": "331311", "title_en": "Maintenance of firefighting and rescue equipment", "title_ar": "صيانة معدات الإطفاء والإنقاذ" },
+      { "code": "331313", "title_en": "Maintenance of pollution control devices", "title_ar": "صيانة أجهزة مكافحة التلوث" },
+      { "code": "331314", "title_en": "Maintenance and operation of pollution control equipment", "title_ar": "صيانة وتشغيل معدات مكافحة التلوث" }
+    ],
+    "requirements_en": [
+      "Valid commercial registration (safety equipment or facilities management)",
+      "OSH team accredited by NCOSH",
+      "Registration on the Council platform",
+      "Payment of service fee within 30 days"
+    ],
+    "requirements_ar": [
+      "سجل تجاري ساري (معدات السلامة أو إدارة المرافق)",
+      "فريق سلامة وصحة مهنية معتمد من المجلس",
+      "التسجيل في منصة المجلس",
+      "سداد رسوم الخدمة خلال 30 يوماً"
+    ],
+    "privileges_en": [
+      "Maintenance services for OSH-related systems",
+      "Periodic technical monitoring of equipment and structures",
+      "Eligibility to apply for Services Track"
+    ],
+    "privileges_ar": [
+      "خدمات الصيانة للأنظمة ذات الصلة بالسلامة والصحة المهنية",
+      "المراقبة الفنية الدورية للمعدات والهياكل",
+      "الأهلية للتقدم لمسار الخدمات"
+    ],
+    "related_job_titles_en": ["OSH Engineer", "OSH Supervisor", "OSH Technician"],
+    "related_job_titles_ar": ["مهندس سلامة وصحة مهنية", "مشرف سلامة وصحة مهنية", "فني سلامة وصحة مهنية"],
+    "related_authorities_en": "Ministry of Industry, SASO, High Commission for Industrial Security, MODON",
+    "related_authorities_ar": "وزارة الصناعة، هيئة المواصفات والمقاييس، الهيئة العليا للأمن الصناعي، مدن",
+    "fees": "3,000 SAR",
+    "fee_amount": 3000,
+    "validity_years": 3,
+    "notes_en": "Maintenance organizations must maintain valid commercial registration and employ accredited OSH kawader.",
+    "notes_ar": "يجب على منشآت الصيانة الحفاظ على سجل تجاري ساري وتوظيف كوادر سلامة وصحة مهنية معتمدة.",
+    "is_active": true,
+    "required_documents": [
+      {
+        "id": "cr_certificate",
+        "type_en": "Commercial Registration (CR) Certificate",
+        "type_ar": "شهادة السجل التجاري",
+        "description_en": "Valid CR certificate from Ministry of Commerce",
+        "description_ar": "شهادة سجل تجاري سارية من وزارة التجارة",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "organization_logo",
+        "type_en": "Organization Logo",
+        "type_ar": "شعار المنشأة",
+        "description_en": "High-resolution logo for certificate (optional)",
+        "description_ar": "شعار عالي الدقة للشهادة (اختياري)",
+        "is_required": false,
+        "allowed_formats": ["png", "jpg", "jpeg"],
+        "max_size_mb": 2
+      }
+    ]
+  },
+  {
+    "id": "hazardous-materials",
+    "type_en": "OSH Hazardous Materials Transport & Treatment Organizations",
+    "type_ar": "منشآت نقل / ومعالجة المواد الخطرة",
+    "icon": "AlertTriangle",
+    "category": "hazardous",
+    "concerned_establishment_en": "Ministry of Interior, Ministry of Municipal Affairs, Ministry of Transport, Ministry of Environment",
+    "concerned_establishment_ar": "وزارة الداخلية، وزارة الشؤون البلدية، وزارة النقل، وزارة البيئة",
+    "activity_codes": [
+      { "code": "381201", "title_en": "Collection and transport of hazardous waste for used oils", "title_ar": "جمع ونقل النفايات الخطرة للزيوت المستعملة" },
+      { "code": "381202", "title_en": "Transport of hazardous medical waste", "title_ar": "نقل النفايات الطبية الخطرة" },
+      { "code": "381204", "title_en": "Transport of hazardous waste", "title_ar": "نقل النفايات الخطرة" },
+      { "code": "381205", "title_en": "Transport of asbestos waste", "title_ar": "نقل نفايات الأسبستوس" },
+      { "code": "390005", "title_en": "Dismantling and storage of asbestos", "title_ar": "تفكيك وتخزين الأسبستوس" },
+      { "code": "390007", "title_en": "Disposal of asbestos", "title_ar": "التخلص من الأسبستوس" },
+      { "code": "239560", "title_en": "Manufacturing of asbestos cement products", "title_ar": "تصنيع منتجات الأسمنت الأسبستوسية" }
+    ],
+    "requirements_en": [
+      "Valid commercial registration",
+      "OSH team accredited by NCOSH",
+      "Registration on the Council platform",
+      "Payment of service fee within 30 days"
+    ],
+    "requirements_ar": [
+      "سجل تجاري ساري",
+      "فريق سلامة وصحة مهنية معتمد من المجلس",
+      "التسجيل في منصة المجلس",
+      "سداد رسوم الخدمة خلال 30 يوماً"
+    ],
+    "privileges_en": [
+      "Transport hazardous materials",
+      "Treat hazardous materials",
+      "Manage hazardous waste"
+    ],
+    "privileges_ar": [
+      "نقل المواد الخطرة",
+      "معالجة المواد الخطرة",
+      "إدارة النفايات الخطرة"
+    ],
+    "related_job_titles_en": ["OSH Engineer", "OSH Supervisor", "OSH Technician"],
+    "related_job_titles_ar": ["مهندس سلامة وصحة مهنية", "مشرف سلامة وصحة مهنية", "فني سلامة وصحة مهنية"],
+    "related_authorities_en": "Ministry of Interior, Ministry of Municipal Affairs, Ministry of Transport, Ministry of Environment",
+    "related_authorities_ar": "وزارة الداخلية، وزارة الشؤون البلدية، وزارة النقل، وزارة البيئة",
+    "fees": "4,000 SAR",
+    "fee_amount": 4000,
+    "validity_years": 2,
+    "notes_en": "Organizations handling hazardous materials must comply with all relevant environmental and safety regulations.",
+    "notes_ar": "يجب على المنشآت التي تتعامل مع المواد الخطرة الامتثال لجميع اللوائح البيئية والسلامة ذات الصلة.",
+    "is_active": true,
+    "required_documents": [
+      {
+        "id": "cr_certificate",
+        "type_en": "Commercial Registration (CR) Certificate",
+        "type_ar": "شهادة السجل التجاري",
+        "description_en": "Valid CR certificate from Ministry of Commerce",
+        "description_ar": "شهادة سجل تجاري سارية من وزارة التجارة",
+        "is_required": true,
+        "allowed_formats": ["pdf"],
+        "max_size_mb": 10
+      },
+      {
+        "id": "organization_logo",
+        "type_en": "Organization Logo",
+        "type_ar": "شعار المنشأة",
+        "description_en": "High-resolution logo for certificate (optional)",
+        "description_ar": "شعار عالي الدقة للشهادة (اختياري)",
+        "is_required": false,
+        "allowed_formats": ["png", "jpg", "jpeg"],
+        "max_size_mb": 2
+      }
+    ]
+  }
+]

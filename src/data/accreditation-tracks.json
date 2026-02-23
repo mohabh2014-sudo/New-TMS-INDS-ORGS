@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "occupational-physician",
+    "title_en": "Occupational Physician",
+    "title_ar": "طبيب عمل",
+    "classification_codes": [
+      { "code": "221224", "title_en": "Specialist Physician in Occupational Diseases", "title_ar": "طبيب اختصاصي امراض مهنية" },
+      { "code": "221299", "title_en": "Other Specialist Physicians", "title_ar": "الأطباء الاختصاصيون الآخرون" }
+    ],
+    "privileges_en": [
+      "Occupational fitness examinations (pre-employment and periodic).",
+      "Healthcare for individuals injured from work accidents and occupational diseases.",
+      "Submitting reports of occupational diseases and work injuries in coordination with social insurance where applicable.",
+      "Submitting return-to-work or job change recommendation reports after injury (third-party services in the context of work accidents and occupational diseases).",
+      "Submitting expert and arbitration reports as a third party where applicable.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الفحوصات اللياقة المهنية (القبلية والدورية)",
+      "الرعاية الصحية للمصابين من حوادث العمل والأمراض المهنية.",
+      "رفع تقارير الأمراض المهنية وإصابات العمل بالتنسيق مع التأمينات الاجتماعية حيث ينطبق",
+      "تقرير توصيات العودة للعمل أو تغيير المنصب بعد الإصابة (خدمات الطرف الثالث في سياق حوادث العمل والأمراض المهنية)",
+      "رفع تقارير الخبرة والتحكيم طرف ثالث حيث ينطبق",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "Accreditation from the Saudi Commission for Health Specialties as an Occupational Physician",
+        "qualification_ar": "أعتماد الهيئة السعودية للتخصصات الصحية كطبيب عمل",
+        "experience_years": null,
+        "exam_required": false,
+        "cadres_required": false,
+        "direct_accreditation": true
+      }
+    ],
+    "accreditation_note_en": "Accreditation from the Saudi Commission for Health Specialties as an Occupational Physician, accredited directly by the Council, with mandatory payment of fees for registration within the Council's list of accredited professionals.",
+    "accreditation_note_ar": "أعتماد الهيئة السعودية للتخصصات الصحية كطبيب عمل يعتمد من طرف المجلس بشكل مباشر مع إلزامية دفع الرسوم مقابل التسجيل ضمن قوائم المعتمدين لدى المجلس",
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Ministry of Health – Saudi Commission for Health Specialties – Public Health Authority – Council of Health Insurance – General Organization for Social Insurance – Health Facilities (Government / Private)",
+    "related_authorities_ar": "وزارة الصحة – الهيئة السعودية للتخصصات الصحية – هيئة الصحة العامة – مجلس الضمان الصحي – المؤسسة العامة التأمينات الاجتماعية – المنشآت الصحية (الحكومية / الخاصة)",
+    "category": "health",
+    "is_active": true
+  },
+  {
+    "id": "occupational-nurse",
+    "title_en": "Occupational Nurse",
+    "title_ar": "ممرض مهني",
+    "classification_codes": [
+      { "code": "222101", "title_en": "Nurse", "title_ar": "ممرض" },
+      { "code": "222199", "title_en": "Other Nursing Specialists", "title_ar": "الاختصاصيون في التمريض الآخرون" }
+    ],
+    "privileges_en": [
+      "Taking samples and assisting in conducting occupational fitness examinations (pre-employment and periodic).",
+      "Providing vaccinations related to occupational risks (such as hepatitis or influenza).",
+      "Following up preventive screening programs for early detection of occupational diseases.",
+      "Measuring exposure to hazardous environmental factors such as noise, radiation, and chemical pollutants.",
+      "Providing first aid in emergency cases.",
+      "Following up preventive screening programs for early detection of occupational diseases.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "أخذ العينات والمساعدة في اجراء فحوصات اللياقة المهنية (القبلية والدورية)",
+      "تقديم اللقاحات المتعلقة بالمخاطر المهنية (مثل التهاب الكبد أو الإنفلونزا).",
+      "متابعة برامج الفحوصات الوقائية للكشف المبكر عن الأمراض المهنية.",
+      "قياس التعرض للعوامل البيئية الخطرة مثل الضوضاء، الإشعاع، والملوثات الكيميائية.",
+      "تقديم الإسعافات في حالات الطوارئ.",
+      "متابعة برامج الفحوصات الوقائية للكشف المبكر عن الأمراض المهنية.",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "Accreditation from the Saudi Commission for Health Specialties as an Occupational Nurse",
+        "qualification_ar": "أعتماد الهيئة السعودية للتخصصات الصحية كممرض مهني",
+        "experience_years": null,
+        "exam_required": false,
+        "cadres_required": false,
+        "direct_accreditation": true
+      }
+    ],
+    "accreditation_note_en": "Accreditation from the Saudi Commission for Health Specialties as an Occupational Nurse, accredited directly by the Council, with mandatory payment of fees for registration within the Council's list of accredited professionals.",
+    "accreditation_note_ar": "أعتماد الهيئة السعودية للتخصصات الصحية كممرض مهني يعتمد من طرف المجلس بشكل مباشر مع إلزامية دفع الرسوم مقابل التسجيل ضمن قوائم المعتمدين لدى المجلس",
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Ministry of Health – Saudi Commission for Health Specialties – Public Health Authority – Council of Health Insurance – General Organization for Social Insurance – Health Facilities (Government / Private)",
+    "related_authorities_ar": "وزارة الصحة – الهيئة السعودية للتخصصات الصحية – هيئة الصحة العامة – مجلس الضمان الصحي – المؤسسة العامة التأمينات الاجتماعية – المنشآت الصحية (الحكومية / الخاصة)",
+    "category": "health",
+    "is_active": true
+  },
+  {
+    "id": "kawader-practitioner",
+    "title_en": "Kawader - Practitioner",
+    "title_ar": "كوادر - مسار ممارس",
+    "classification_codes": [
+      { "code": "KWD-PRC", "title_en": "Kawader Practitioner Certificate", "title_ar": "شهادة كوادر - مسار ممارس" }
+    ],
+    "privileges_en": [
+      "Recognition as a foundational OSH practitioner.",
+      "Eligibility to progress to higher accreditation tracks.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الاعتراف كممارس أساسي في السلامة والصحة المهنية.",
+      "الأهلية للترقي إلى مسارات الاعتماد الأعلى.",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية.",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس."
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "Diploma in any field",
+        "qualification_ar": "دبلوم في أي تخصص",
+        "experience_years": 1,
+        "exam_required": false,
+        "cadres_required": false,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "Bachelor's degree in any field",
+        "qualification_ar": "بكالوريوس في أي تخصص",
+        "experience_years": 0,
+        "exam_required": false,
+        "cadres_required": false,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": "NEBOSH IGC holders receive a 1-year reduction in experience requirements.",
+    "accreditation_note_ar": "حاملو شهادة NEBOSH IGC يحصلون على تخفيض سنة واحدة في متطلبات الخبرة.",
+    "fee_amount": 300,
+    "validity_years": 3,
+    "related_authorities_en": "National Council for Occupational Safety and Health",
+    "related_authorities_ar": "المجلس الوطني للسلامة والصحة المهنية",
+    "category": "general",
+    "is_active": true
+  },
+  {
+    "id": "kawader-professional",
+    "title_en": "Kawader - Professional",
+    "title_ar": "كوادر- مسار محترف",
+    "classification_codes": [
+      { "code": "KWD-PRO", "title_en": "Kawader Professional Certificate", "title_ar": "شهادة كوادر- مسار محترف" }
+    ],
+    "privileges_en": [
+      "Recognition as a professional OSH practitioner.",
+      "Prerequisite for advanced OSH accreditation tracks.",
+      "Professional membership in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الاعتراف كممارس احترافي في السلامة والصحة المهنية.",
+      "شرط مسبق لمسارات الاعتماد المتقدمة للسلامة والصحة المهنية.",
+      "العضوية المهنية في المجلس الوطني للسلامة والصحة المهنية.",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس."
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "Bachelor's degree specializing in OSH",
+        "qualification_ar": "بكالوريوس تخصص سلامة وصحة مهنية",
+        "experience_years": 2,
+        "exam_required": false,
+        "cadres_required": false,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "Bachelor's degree in a technical specialization",
+        "qualification_ar": "بكالوريوس تخصص تقني",
+        "experience_years": 3,
+        "exam_required": false,
+        "cadres_required": false,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": "NEBOSH IGC holders receive a 2-year reduction in experience requirements. Kawader Practitioner is NOT required for Kawader Professional.",
+    "accreditation_note_ar": "حاملو شهادة NEBOSH IGC يحصلون على تخفيض سنتين في متطلبات الخبرة. كوادر - مسار ممارس ليس شرطاً للحصول على كوادر- مسار محترف.",
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "National Council for Occupational Safety and Health",
+    "related_authorities_ar": "المجلس الوطني للسلامة والصحة المهنية",
+    "category": "general",
+    "is_active": true
+  },
+  {
+    "id": "osh-expert",
+    "kawader_professional_required": true,
+    "title_en": "OSH Expert",
+    "title_ar": "خبير سلامة وصحة مهنية",
+    "classification_codes": [
+      { "code": "21490707", "title_en": "OSH Engineering Expert", "title_ar": "خبير هندسة الصحة والسلامة" },
+      { "code": "21490707", "title_en": "Senior Environmental OSH Engineering Expert", "title_ar": "خبير أول هندسة الصحة والسلامة البيئية" },
+      { "code": "22630206", "title_en": "OSH Expert", "title_ar": "خبير صحة وسلامة مهنية" },
+      { "code": "22630207", "title_en": "Senior OSH Expert", "title_ar": "خبير أول صحة وسلامة مهنية" }
+    ],
+    "privileges_en": [
+      "Holding any of the job titles referred to in the Saudi Standard Classification of Occupations column.",
+      "Studying the work environment and identifying chemical, physical, radiological, and biological hazards in the workplace and proposing methods and procedures to avoid their effects on workers, and referring workers for periodic medical examinations to verify that they are not affected by occupational diseases.",
+      "Measuring and examining levels of lighting, ventilation, and noise at work sites and comparing them with acceptable levels and recommending corrective actions.",
+      "Developing work methods and procedures and keeping pace with developments in the field of occupational health.",
+      "Preparing documents and reports related to occupational health and maintaining them in the relevant database in accordance with governing policies and procedures, and ensuring the application of general safety principles and rules while carrying out various occupational health tasks.",
+      "Monitoring and following up procedures for the disposal of liquid and solid industrial waste to avoid their effects on environmental health.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الحصول على أي من المسميات الوظيفية المشار لها في عمود التصنيف السعودي الموحد للمهن",
+      "دراسة بيئة العمل وتحديد المخاطر الكيميائية والفيزيائية والإشعاعية والبيولوجية في بيئة العمل واقتراح أساليب وإجراءات تفادي تأثيراتها على العاملين وتحويل العاملين للفحص الطبي الدوري للتثبت من عدم تأثرهم بأمراض مهنية",
+      "قياس وفحص مستويات الاضاءة والتهوية والضجيج في مواقع العمل ومقارنتها بالمستويات المقبولة والتوصية بالإجراءات التصويبية",
+      "تطوير أساليب وإجراءات العمل ومواكبة التطورات في مجال الصحة المهنية",
+      "إعداد الوثائق والتقارير المتعلقة بالصحة المهنية وحفظها في قاعدة البيانات الخاصة بها وفقا للسياسات والإجراءات المنظمة، وضمان تطبيق مبادئ وقواعد السلامة العامة أثناء القيام بمختلف أعمال الصحة المهنية",
+      "مراقبة ومتابعة إجراءات التخلص من النفايات الصناعية السائلة والصلبة لتفادي تأثيراتها على صحة البيئة",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Bachelor's degree specializing in OSH",
+        "qualification_ar": "على الأقل بكالوريوس تخصص سلامة وصحة مهنية",
+        "experience_years": 5,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Bachelor's degree in a technical specialization",
+        "qualification_ar": "على الأقل بكالوريوس تخصص تقني",
+        "experience_years": 8,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": null,
+    "accreditation_note_ar": null,
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Saudi Council of Engineers",
+    "related_authorities_ar": "الهيئة السعودية للمهندسين",
+    "category": "engineering",
+    "is_active": true
+  },
+  {
+    "id": "osh-consultant",
+    "kawader_professional_required": true,
+    "title_en": "OSH Consultant / OSH Advisor",
+    "title_ar": "استشاري سلامة وصحة مهنية",
+    "classification_codes": [
+      { "code": "21490708", "title_en": "Environmental OSH Engineering Consultant", "title_ar": "ستشار هندسة الصحة والسلامة البيئية" },
+      { "code": "226302", "title_en": "OSH Specialist", "title_ar": "أخصائي صحة وسلامة مهنية" },
+      { "code": "226397", "title_en": "Security and Safety Specialist", "title_ar": "أخصائي أمن وسلامة" }
+    ],
+    "privileges_en": [
+      "Holding any of the job titles referred to in the Saudi Standard Classification of Occupations column.",
+      "Developing, implementing, and reviewing OSH policies and procedures to ensure legal compliance, in addition to managing incident reporting and investigation, and providing specialized advice in risk management.",
+      "Coordinating training and awareness programs in the field of OSH, and promoting a culture of safety and well-being among employees.",
+      "Coordinating with relevant authorities to reduce operational impact and ensure performance monitoring in accordance with approved standards.",
+      "Emergency management and planning through developing emergency manuals and procedures, maintaining evacuation plans, and implementing periodic emergency drills to ensure readiness.",
+      "Risk management and continuous improvement through conducting periodic audits and updating safety policies in accordance with best practices.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الحصول على أي من المسميات الوظيفية المشار لها في عمود التصنيف السعودي الموحد للمهن",
+      "تطوير وتنفيذ ومراجعة سياسات وإجراءات السلامة والصحة المهنية لضمان الامتثال القانوني، إضافةً إلى إدارة الإبلاغ عن الحوادث والتحقيق فيها، وتقديم المشورة المتخصصة في إدارة المخاطر.",
+      "تنسيق برامج التدريب والتوعية في مجال السلامة والصحة المهنية، وتعزيز ثقافة السلامة والرفاهية بين الموظفين.",
+      "التنسيق مع الجهات المختصة لتقليل التأثير التشغيلي، وضمان مراقبة الأداء وفقًا للمعايير المعتمدة.",
+      "إدارة الطوارئ والتخطيط عبر تطوير أدلة وإجراءات الطوارئ، وصيانة خطط الإخلاء، وتنفيذ تدريبات الطوارئ الدورية لضمان الجاهزية.",
+      "إدارة المخاطر والتحسين المستمر من خلال تنفيذ عمليات التدقيق الدورية وتحديث سياسات السلامة وفقًا لأفضل الممارسات.",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Bachelor's degree specializing in OSH",
+        "qualification_ar": "على الأقل بكالوريوس تخصص سلامة وصحة مهنية",
+        "experience_years": 5,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Bachelor's degree in a technical specialization",
+        "qualification_ar": "على الأقل بكالوريوس تخصص تقني",
+        "experience_years": 8,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": null,
+    "accreditation_note_ar": null,
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Saudi Council of Engineers",
+    "related_authorities_ar": "الهيئة السعودية للمهندسين",
+    "category": "engineering",
+    "is_active": true
+  },
+  {
+    "id": "osh-engineer",
+    "kawader_professional_required": true,
+    "title_en": "OSH Engineer",
+    "title_ar": "مهندس سلامة وصحة مهنية",
+    "classification_codes": [
+      { "code": "21490701", "title_en": "Assistant Health, Safety and Environment Engineer", "title_ar": "مهندس الصحة والسلامة والبيئة مساعد" },
+      { "code": "21490702", "title_en": "Health, Safety and Environment Engineer", "title_ar": "مهندس الصحة والسلامة والبيئة" },
+      { "code": "21490703", "title_en": "Associate Health, Safety and Environment Engineer", "title_ar": "مهندس الصحة والسلامة والبيئة مشارك" },
+      { "code": "21490704", "title_en": "Professional Health, Safety and Environment Engineer", "title_ar": "مهندس الصحة والسلامة والبيئة محترف" },
+      { "code": "21490705", "title_en": "Senior Professional Health, Safety and Environment Engineer", "title_ar": "مهندس الصحة والسلامة والبيئة محترف أول" }
+    ],
+    "privileges_en": [
+      "Holding any of the job titles referred to in the Saudi Standard Classification of Occupations column.",
+      "Applying knowledge of current industrial policies, regulations, and procedures related to OSH.",
+      "Reviewing plans for new machinery and equipment to ensure compliance with safety requirements.",
+      "Inspecting facilities, machinery, safety equipment, or products to identify potential hazards and recommend corrective actions.",
+      "Contributing to the investigation of work accidents and occupational diseases.",
+      "Supervising the installation of safety devices and equipment.",
+      "Creating or reviewing existing employee safety programs and recommending improvements.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الحصول على أي من المسميات الوظيفية المشار لها في عمود التصنيف السعودي الموحد للمهن",
+      "تطبيق المعرفة بالسياسات واللوائح والإجراءات الصناعية الحالية المتعلقة بالسلامة والصحة المهنية.",
+      "مراجعة خطط الآلات والمعدات الجديدة للتأكد من امتثالها لمتطلبات السلامة.",
+      "تفتيش المرافق والآلات ومعدات السلامة أو المنتجات لتحديد المخاطر المحتملة والتوصية بالإجراءات التصحيحية.",
+      "المساهمة في التحقيق في حوادث العمل والأمراض المهنية.",
+      "الإشراف على تركيب أجهزة ومعدات السلامة.",
+      "إنشاء أو مراجعة برامج سلامة الموظفين الحالية والتوصية بالتحسينات.",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Bachelor's degree specializing in OSH",
+        "qualification_ar": "على الأقل بكالوريوس تخصص سلامة وصحة مهنية",
+        "experience_years": 1,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Bachelor's degree in a technical specialization",
+        "qualification_ar": "على الأقل بكالوريوس تخصص تقني",
+        "experience_years": 3,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": "If the candidate is accredited by the Saudi Council of Engineers, they are accredited directly by the Council, with mandatory payment of fees and the requirement to obtain the Kawader Professional OSH certificate.",
+    "accreditation_note_ar": "في حال كان المرشح معتمد من الهيئة السعودية للمهندسين يعتمد من طرف المجلس بشكل مباشر مع إلزامية دفع الرسوم وشرط الحصول على شهادة كوادر السلامة والصحة المهنية مسار محترف",
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Saudi Council of Engineers",
+    "related_authorities_ar": "الهيئة السعودية للمهندسين",
+    "category": "engineering",
+    "is_active": true
+  },
+  {
+    "id": "osh-supervisor",
+    "kawader_professional_required": true,
+    "title_en": "OSH Supervisor",
+    "title_ar": "مشرف سلامة وصحة مهنية",
+    "classification_codes": [
+      { "code": "32570101", "title_en": "Assistant OSH Supervisor", "title_ar": "مشرف صحة وسلامة مهنية مساعد" },
+      { "code": "32570102", "title_en": "OSH Supervisor", "title_ar": "مشرف صحة وسلامة مهنية" },
+      { "code": "32570103", "title_en": "OSH Practitioner Supervisor", "title_ar": "مشرف صحة وسلامة مهنية ممارس" },
+      { "code": "325701", "title_en": "Senior OSH Practitioner Supervisor", "title_ar": "مشرف صحة وسلامة مهنية ممارس أول" },
+      { "code": "32570105", "title_en": "Second OSH Practitioner Supervisor", "title_ar": "مشرف صحة وسلامة مهنية ممارس ثاني" },
+      { "code": "32570107", "title_en": "Senior Advanced OSH Supervisor", "title_ar": "مشرف صحة وسلامة مهنية متقدم أول" }
+    ],
+    "privileges_en": [
+      "Holding any of the job titles referred to in the Saudi Standard Classification of Occupations column.",
+      "Conducting various inspection operations at work sites regarding OSH, such as periodic inspections and emergency inspections, recording inspection results in dedicated records, and comparing them with approved standards.",
+      "Preparing equipment and devices for measuring environmental factors and measuring temperature, humidity, noise, and vibration using measuring devices, documenting the results in approved records, and following up on addressing resulting hazards with the relevant authorities.",
+      "Preparing OSH instructions and procedures, safe work instructions, and evacuation instructions, and raising workers' awareness of instructions and procedures.",
+      "Preparing and submitting work reports, documenting and archiving them.",
+      "Preparing and equipping requirements for investigating accidents and injuries and contributing to conducting investigation processes and documenting results.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الحصول على أي من المسميات الوظيفية المشار لها في عمود التصنيف السعودي الموحد للمهن",
+      "اجراء عمليات التفتيش المختلفة في مواقع العمل بشان السلامة والصحة المهنية كالتفتيش الدوري والتفتيش الطارئ، وتسجيل نتائج التفتيش في السجلات الخاصة ومقارنتها مع المعايير المعتمدة",
+      "تجهيز معدات واجهزة قياس العوامل البيئية وقياس درجة الحرارة والرطوبة والضجيج والاهتزاز باستخدام اجهزة القياس وتوثيق النتائج في السجلات المعتمدة ومتابعة معالجة الاخطار الناجمة مع الجهات المختصة",
+      "اعداد تعليمات واجراءات السلامة والصحة المهنية وتعليمات العمل الامن وتعليمات الاخلاء وتوعية العاملين بالتعليمات والاجراءات",
+      "اعداد وتقديم تقارير العمل وتوثيقها وحفظها",
+      "تحضير وتجهيز مستلزمات التحقيق في الحوادث والاصابات والمساهمة في اجراء عمليات التحقيق وتوثيق النتائج",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Diploma specializing in OSH",
+        "qualification_ar": "على الأقل دبلوم تخصص سلامة وصحة مهنية",
+        "experience_years": 2,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Diploma in a technical specialization",
+        "qualification_ar": "على الأقل دبلوم تخصص تقني",
+        "experience_years": 3,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Diploma in a non-technical specialization",
+        "qualification_ar": "على الأقل دبلوم تخصص غير تقني",
+        "experience_years": 4,
+        "exam_required": true,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": "If the candidate is accredited by the Saudi Council of Engineers, they are accredited directly by the Council, with mandatory payment of fees and the requirement to obtain the Kawader Professional OSH certificate. Accreditation fees do not include exam fees.",
+    "accreditation_note_ar": "في حال كان المرشح معتمد من الهيئة السعودية للمهندسين يعتمد من طرف المجلس بشكل مباشر مع إلزامية دفع الرسوم وشرط الحصول على شهادة كوادر السلامة والصحة المهنية مسار محترف. رسوم الاعتماد لا تشمل على رسوم الاختبار",
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Saudi Council of Engineers",
+    "related_authorities_ar": "الهيئة السعودية للمهندسين",
+    "category": "engineering",
+    "is_active": true
+  },
+  {
+    "id": "osh-ms-auditor",
+    "kawader_professional_required": true,
+    "title_en": "OSH MS Auditor",
+    "title_ar": "مدقق نظام إدارة السلامة والصحة المهنية",
+    "classification_codes": [
+      { "code": "214194", "title_en": "Internal Quality Systems Auditor", "title_ar": "مدقق داخلي أنظمة جودة" },
+      { "code": "214195", "title_en": "Senior Quality Systems Auditor", "title_ar": "كبير مدققي أنظمة جودة" }
+    ],
+    "privileges_en": [
+      "Planning and implementing audits of OSH management systems in establishments.",
+      "Working on developing and improving the OSH management system.",
+      "Assisting in developing customized policies and procedures according to employers' needs.",
+      "Contributing to conducting investigations of work accidents and occupational diseases.",
+      "Developing and implementing OSH training programs according to employers' needs.",
+      "Conducting inspections to ensure compliance with OSH standards at work sites.",
+      "Providing supervision and guidance in the field of safety at work sites.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "تخطيط وتنفيذ عمليات تدقيق نظام إدارة السلامة والصحة المهنية في المنشآت",
+      "العمل على تطوير و تحسين نظام إدارة السلامة والصحة المهنية",
+      "المساعدة في تطوير سياسات وإجراءات مخصصة وفقًا لاحتياجات أصحاب العمل.",
+      "المساهمة في إجراء تحقيقات حوادث العمل والأمراض المهنية",
+      "تطوير وتنفيذ برامج التدريب على السلامة والصحة المهنية وفقًا لاحتياجات أصحاب العمل.",
+      "إجراء عمليات تفتيش لضمان الامتثال لمعايير السلامة والصحة المهنية في مواقع العمل.",
+      "تقديم الإشراف والإرشاد في مجال السلامة بمواقع العمل.",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Diploma specializing in OSH",
+        "qualification_ar": "على الأقل دبلوم تخصص سلامة وصحة مهنية",
+        "experience_years": 4,
+        "exam_required": true,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Diploma in a technical specialization",
+        "qualification_ar": "على الأقل دبلوم تخصص تقني",
+        "experience_years": 6,
+        "exam_required": true,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Diploma in a non-technical specialization",
+        "qualification_ar": "على الأقل دبلوم تخصص غير تقني",
+        "experience_years": 8,
+        "exam_required": true,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": "If the candidate is accredited by the Saudi Council of Engineers, they are accredited directly by the Council, with mandatory payment of fees and the requirement to obtain the Kawader Professional OSH certificate. Accreditation fees do not include exam fees.",
+    "accreditation_note_ar": "في حال كان المرشح معتمد من الهيئة السعودية للمهندسين يعتمد من طرف المجلس بشكل مباشر مع إلزامية دفع الرسوم وشرط الحصول على شهادة كوادر السلامة والصحة المهنية مسار محترف. رسوم الاعتماد لا تشمل على رسوم الاختبار",
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Saudi Accreditation Center (SAAC)",
+    "related_authorities_ar": "المركز السعودي للاعتماد SAAC",
+    "category": "inspection",
+    "is_active": true
+  },
+  {
+    "id": "osh-inspector",
+    "kawader_professional_required": true,
+    "title_en": "OSH Inspector",
+    "title_ar": "مفتش سلامة وصحة مهنية",
+    "classification_codes": [
+      { "code": "325703", "title_en": "OSH Inspector", "title_ar": "مفتش صحة وسلامة مهنية" },
+      { "code": "325704", "title_en": "Product Safety Inspector", "title_ar": "مفتش سلامة المنتج" },
+      { "code": "325702", "title_en": "Environmental Protection Inspector", "title_ar": "مفتش حماية البيئة" },
+      { "code": "325706", "title_en": "OSH Inspector", "title_ar": "مفتش سلامة مهنية" },
+      { "code": "325707", "title_en": "Oil and Gas OSH Inspector", "title_ar": "مفتش سلامة مهنية نفط وغاز" },
+      { "code": "325708", "title_en": "Chemical Hazards OSH Inspector", "title_ar": "مفتش سلامة مهنية أخطار كيميائية" },
+      { "code": "325709", "title_en": "Mechanical Hazards OSH Inspector", "title_ar": "مفتش سلامة مهنية أخطار ميكانيكية" },
+      { "code": "325710", "title_en": "Environmental Hazards OSH Inspector", "title_ar": "مفتش سلامة مهنية أخطار بيئية" },
+      { "code": "325711", "title_en": "Electrical Hazards OSH Inspector", "title_ar": "مفتش سلامة مهنية أخطار كهربائية" },
+      { "code": "325712", "title_en": "Occupational Health Inspector", "title_ar": "مفتش صحة مهنية" },
+      { "code": "325799", "title_en": "Environmental and Occupational Health Inspectors and their Assistants", "title_ar": "مفتشو الصحة البيئية والمهنية ومساعديهم الأخرون" },
+      { "code": "331501", "title_en": "Accident Inspector", "title_ar": "مفتش حوادث" }
+    ],
+    "privileges_en": [
+      "Holding any of the job titles referred to in the Saudi Standard Classification of Occupations column.",
+      "Inspecting equipment and machinery accurately to ensure compliance with OSH regulations.",
+      "Assessing the adequacy of protective equipment and ensuring that employees have everything they need to work safely.",
+      "Preparing reports.",
+      "Issuing legal notices.",
+      "Recording legal violations.",
+      "Providing advice and information to employers regarding OSH.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الحصول على أي من المسميات الوظيفية المشار لها في عمود التصنيف السعودي الموحد للمهن",
+      "فحص المعدات والآلات بدقة لضمان الامتثال للوائح السلامة والصحة المهنية،.",
+      "تقييم مدى ملاءمة معدات الحماية والتأكد من أن الموظفين لديهم كل ما يحتاجونه للعمل بأمان.",
+      "إعداد التقارير.",
+      "إصدار الإخطارات القانونية.",
+      "تسجيل المخالفات القانونية.",
+      "تقديم المشورة والمعلومات لأصحاب العمل بشأن السلامة والصحة المهنية.",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Diploma specializing in OSH",
+        "qualification_ar": "على الأقل دبلوم تخصص سلامة وصحة مهنية",
+        "experience_years": 2,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Diploma in a technical specialization",
+        "qualification_ar": "على الأقل دبلوم تخصص تقني",
+        "experience_years": 3,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Diploma in a non-technical specialization",
+        "qualification_ar": "على الأقل دبلوم تخصص غير تقني",
+        "experience_years": 4,
+        "exam_required": true,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": "Accreditation fees do not include exam fees.",
+    "accreditation_note_ar": "رسوم الاعتماد لا تشمل على رسوم الاختبار",
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Inspection Agency – Ministry of Human Resources – National Inspection and Oversight Center",
+    "related_authorities_ar": "وكالة التفتيش وزارة الموارد البشرية – المركز الوطني للتفتيش والرقابة",
+    "category": "inspection",
+    "is_active": true
+  },
+  {
+    "id": "osh-trainer",
+    "kawader_professional_required": true,
+    "title_en": "OSH Trainer",
+    "title_ar": "مدرب سلامة وصحة مهنية",
+    "classification_codes": [
+      { "code": "235109", "title_en": "Training of Trainers Specialist", "title_ar": "اختصاصي تدريب مدربين" },
+      { "code": "235986", "title_en": "Trainer", "title_ar": "مدرب" },
+      { "code": "312203", "title_en": "Industrial Vocational Trainer", "title_ar": "مدرب مهني صناعي" }
+    ],
+    "note_en": "There may be a need to create new job titles",
+    "note_ar": "قد يحتاج الأمر إلى إستحداث مسميات جديدة",
+    "privileges_en": [
+      "Holding any of the job titles referred to in the Saudi Standard Classification of Occupations column.",
+      "Providing training in the field of OSH in training centers and companies.",
+      "Proposing and delivering specialized training courses in the field of OSH through the Council's platform – Live Courses Track.",
+      "Correcting examinations in the field of OSH.",
+      "Participating in building and arbitrating specialized OSH training programs for accreditation.",
+      "Providing training needs analysis services for individuals and establishments.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الحصول على أي من المسميات الوظيفية المشار لها في عمود التصنيف السعودي الموحد للمهن",
+      "تقديم التدريب في مجال السلامة والصحة المهنية في المراكز التدريبية والشركات،",
+      "إقتراح وتقديم الدوارت التدريبية التخصصية في مجال السلامة والصحة المهنية عبر منصة المجلس مسار الدورات الحية",
+      "تصحيح الاختبارات في مجال السلامة والصحة المهنية",
+      "يشارك في بناء وتحكيم البرامج التدريبية التخصصية في مجال السلامة والصحة المهنية للاعتماد",
+      "تقديم خدمات تحليل الاحتياج التدريبي للأفراد والمنشآت",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Diploma specializing in OSH",
+        "qualification_ar": "على الأقل دبلوم تخصص سلامة وصحة مهنية",
+        "experience_years": 2,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Diploma in a technical specialization",
+        "qualification_ar": "على الأقل دبلوم تخصص تقني",
+        "experience_years": 3,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Diploma in a non-technical specialization",
+        "qualification_ar": "على الأقل دبلوم تخصص غير تقني",
+        "experience_years": 4,
+        "exam_required": true,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": "Accreditation fees do not include exam fees.",
+    "accreditation_note_ar": "رسوم الاعتماد لا تشمل على رسوم الاختبار",
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Technical and Vocational Training Corporation",
+    "related_authorities_ar": "المؤسسة العامة للتدريب التقني والفني",
+    "category": "training",
+    "is_active": true
+  },
+  {
+    "id": "ergonomic-specialist",
+    "kawader_professional_required": true,
+    "title_en": "Ergonomic Specialist",
+    "title_ar": "اخصائي ارغونوميا",
+    "classification_codes": [],
+    "privileges_en": [
+      "Holding any of the job titles referred to in the Saudi Standard Classification of Occupations column.",
+      "Analyzing and designing workstations to ensure their ergonomic suitability for workers.",
+      "Assessing physical and psychological risks associated with the work environment.",
+      "Developing recommendations to improve the work environment and reduce musculoskeletal disorders.",
+      "Training workers on ergonomic practices and correct sitting and standing postures.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الحصول على أي من المسميات الوظيفية المشار لها في عمود التصنيف السعودي الموحد للمهن",
+      "تحليل وتصميم محطات العمل لضمان ملاءمتها للعاملين من الناحية الأرغونومية.",
+      "تقييم المخاطر الجسدية والنفسية المرتبطة ببيئة العمل.",
+      "تطوير توصيات لتحسين بيئة العمل والحد من الاضطرابات العضلية الهيكلية.",
+      "تدريب العاملين على الممارسات الأرغونومية ووضعيات الجلوس والوقوف الصحيحة.",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Bachelor's degree specializing in OSH or related field",
+        "qualification_ar": "على الأقل بكالوريوس تخصص سلامة وصحة مهنية أو مجال ذو صلة",
+        "experience_years": 3,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Bachelor's degree in a technical specialization",
+        "qualification_ar": "على الأقل بكالوريوس تخصص تقني",
+        "experience_years": 5,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": null,
+    "accreditation_note_ar": null,
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Saudi Council of Engineers",
+    "related_authorities_ar": "الهيئة السعودية للمهندسين",
+    "category": "engineering",
+    "is_active": true
+  },
+  {
+    "id": "incidents-lead-investigator",
+    "kawader_professional_required": true,
+    "title_en": "Incidents Lead Investigator",
+    "title_ar": "قائد فريق التحقيق",
+    "classification_codes": [],
+    "privileges_en": [
+      "Holding any of the job titles referred to in the Saudi Standard Classification of Occupations column.",
+      "Leading investigation teams for work accidents and occupational diseases.",
+      "Developing investigation methodologies and root cause analysis procedures.",
+      "Coordinating with relevant authorities during major incident investigations.",
+      "Preparing comprehensive investigation reports with recommendations.",
+      "Training investigation team members on investigation techniques.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الحصول على أي من المسميات الوظيفية المشار لها في عمود التصنيف السعودي الموحد للمهن",
+      "قيادة فرق التحقيق في حوادث العمل والأمراض المهنية.",
+      "تطوير منهجيات التحقيق وإجراءات تحليل الأسباب الجذرية.",
+      "التنسيق مع الجهات المختصة أثناء التحقيق في الحوادث الكبرى.",
+      "إعداد تقارير تحقيق شاملة مع التوصيات.",
+      "تدريب أعضاء فريق التحقيق على تقنيات التحقيق.",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Bachelor's degree specializing in OSH",
+        "qualification_ar": "على الأقل بكالوريوس تخصص سلامة وصحة مهنية",
+        "experience_years": 5,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Bachelor's degree in a technical specialization",
+        "qualification_ar": "على الأقل بكالوريوس تخصص تقني",
+        "experience_years": 8,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": null,
+    "accreditation_note_ar": null,
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Saudi Council of Engineers",
+    "related_authorities_ar": "الهيئة السعودية للمهندسين",
+    "category": "inspection",
+    "is_active": true
+  },
+  {
+    "id": "incidents-investigator",
+    "kawader_professional_required": true,
+    "title_en": "Incidents Investigator",
+    "title_ar": "محقق",
+    "classification_codes": [],
+    "privileges_en": [
+      "Holding any of the job titles referred to in the Saudi Standard Classification of Occupations column.",
+      "Investigating work accidents and near-miss incidents.",
+      "Collecting and analyzing evidence related to workplace incidents.",
+      "Interviewing witnesses and documenting findings.",
+      "Identifying root causes and contributing factors of incidents.",
+      "Preparing investigation reports with corrective action recommendations.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الحصول على أي من المسميات الوظيفية المشار لها في عمود التصنيف السعودي الموحد للمهن",
+      "التحقيق في حوادث العمل والحوادث الوشيكة.",
+      "جمع وتحليل الأدلة المتعلقة بحوادث مكان العمل.",
+      "مقابلة الشهود وتوثيق النتائج.",
+      "تحديد الأسباب الجذرية والعوامل المساهمة في الحوادث.",
+      "إعداد تقارير التحقيق مع توصيات الإجراءات التصحيحية.",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Bachelor's degree specializing in OSH",
+        "qualification_ar": "على الأقل بكالوريوس تخصص سلامة وصحة مهنية",
+        "experience_years": 3,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Bachelor's degree in a technical specialization",
+        "qualification_ar": "على الأقل بكالوريوس تخصص تقني",
+        "experience_years": 5,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": null,
+    "accreditation_note_ar": null,
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Saudi Council of Engineers",
+    "related_authorities_ar": "الهيئة السعودية للمهندسين",
+    "category": "inspection",
+    "is_active": true
+  },
+  {
+    "id": "loss-evaluator",
+    "kawader_professional_required": true,
+    "title_en": "Loss Evaluator",
+    "title_ar": "مقيم خسائر",
+    "classification_codes": [
+      { "code": "331501", "title_en": "Incident Inspector", "title_ar": "مفتش حوادث" }
+    ],
+    "privileges_en": [
+      "Analyzing accidents and injuries in the work environment to determine root causes and the extent of their impact on individuals and the establishment.",
+      "Estimating direct and indirect costs of accidents, such as treatment costs, compensations, and lost productivity.",
+      "Reviewing the establishment's compliance with OSH regulations and identifying any gaps that affect the work environment.",
+      "Preparing comprehensive reports on losses resulting from accidents with proposing corrective actions to prevent recurrence.",
+      "Developing risk reduction strategies,",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "تحليل الحوادث والإصابات في بيئة العمل لتحديد الأسباب الجذرية ومدى تأثيرها على الأفراد والمنشأة.",
+      "تقدير التكاليف المباشرة وغير المباشرة للحوادث، مثل تكاليف العلاج، التعويضات، والإنتاجية المفقودة.",
+      "مراجعة مدى التزام المنشأة بلوائح السلامة والصحة المهنية وتحديد أي ثغرات تؤثر على بيئة العمل.",
+      "إعداد تقارير شاملة حول الخسائر الناتجة عن الحوادث مع اقتراح إجراءات تصحيحية لمنع تكرارها.",
+      "تطوير استراتيجيات الحد من المخاطر,",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Bachelor's degree specializing in OSH",
+        "qualification_ar": "على الأقل بكالوريوس تخصص سلامة وصحة مهنية",
+        "experience_years": 1,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Bachelor's degree in a technical specialization",
+        "qualification_ar": "على الأقل بكالوريوس تخصص تقني",
+        "experience_years": 3,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": null,
+    "accreditation_note_ar": null,
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Saudi Council of Engineers",
+    "related_authorities_ar": "الهيئة السعودية للمهندسين",
+    "category": "inspection",
+    "is_active": true
+  },
+  {
+    "id": "actuarial-analyst",
+    "kawader_professional_required": true,
+    "title_en": "Actuarial Analyst",
+    "title_ar": "اكتواري",
+    "classification_codes": [
+      { "code": "212001", "title_en": "Actuarial Specialist", "title_ar": "أخصائي اكتواري" },
+      { "code": "331401", "title_en": "Actuarial Technician", "title_ar": "فني اكتواري" },
+      { "code": "331402", "title_en": "Assistant Actuary", "title_ar": "مساعد اكتواري" }
+    ],
+    "privileges_en": [
+      "Holding any of the job titles referred to in the Saudi Standard Classification of Occupations column.",
+      "Analyzing accident data: studying previous accident data, such as accident frequency and severity, to estimate potential future losses.",
+      "Evaluating compensation costs: estimating the actual costs of compensations to be paid to insured individuals, whether medical compensations, vehicle repairs, or property losses.",
+      "Analyzing trends and emerging risks: studying factors that may affect accident rates such as climate changes, technological advancement, or regulatory policies.",
+      "Conducting sensitivity analysis and risk assessments: evaluating potential impacts of different scenarios on the stability of the insurance company, such as natural disasters or economic crises.",
+      "Compliance with laws and regulatory regulations and preparing reports and recommendations.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الحصول على أي من المسميات الوظيفية المشار لها في عمود التصنيف السعودي الموحد للمهن",
+      "تحليل بيانات الحوادث: دراسة بيانات الحوادث السابقة، مثل تواتر الحوادث وشدتها، لتقدير الخسائر المستقبلية المحتملة.",
+      "تقييم تكلفة التعويضات: تقدير التكاليف الفعلية للتعويضات التي يجب دفعها للمؤمن عليهم، سواء كانت تعويضات طبية، إصلاحات المركبات، أو خسائر الممتلكات.",
+      "تحليل الاتجاهات والمخاطر الناشئة: دراسة العوامل التي قد تؤثر على معدلات الحوادث مثل التغيرات المناخية، التقدم التكنولوجي، أو السياسات التنظيمية.",
+      "إجراء اختبارات الحساسية (Sensitivity Analysis) والمخاطر: تقييم التأثيرات المحتملة للسيناريوهات المختلفة على استقرار شركة التأمين، مثل الكوارث الطبيعية أو الأزمات الاقتصادية.",
+      "التوافق مع القوانين واللوائح التنظيمية وإعداد التقارير والتوصيات.",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Bachelor's degree specializing in OSH",
+        "qualification_ar": "على الأقل بكالوريوس تخصص سلامة وصحة مهنية",
+        "experience_years": 5,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Bachelor's degree in a technical specialization",
+        "qualification_ar": "على الأقل بكالوريوس تخصص تقني",
+        "experience_years": 8,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": "If the candidate is accredited by the Saudi Council of Engineers, they are accredited directly by the Council, with mandatory payment of fees and the requirement to obtain the Kawader Professional OSH certificate.",
+    "accreditation_note_ar": "في حال كان المرشح معتمد من الهيئة السعودية للمهندسين يعتمد من طرف المجلس بشكل مباشر مع إلزامية دفع الرسوم وشرط الحصول على شهادة كوادر السلامة والصحة المهنية مسار محترف",
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Saudi Council of Engineers",
+    "related_authorities_ar": "الهيئة السعودية للمهندسين",
+    "category": "engineering",
+    "is_active": true
+  },
+  {
+    "id": "osh-technician",
+    "kawader_professional_required": true,
+    "title_en": "OSH Technician",
+    "title_ar": "فني سلامة وصحة مهنية",
+    "classification_codes": [
+      { "code": "325713", "title_en": "Occupational Safety and Security Technician", "title_ar": "فني أمن وسلامة مهنية" },
+      { "code": "325714", "title_en": "Occupational Health Technician", "title_ar": "فني صحة مهنية" },
+      { "code": "325715", "title_en": "Firefighting Technician", "title_ar": "فني مكافحة الحرائق" }
+    ],
+    "privileges_en": [
+      "Holding any of the job titles referred to in the Saudi Standard Classification of Occupations column.",
+      "Inspecting, testing, and evaluating work environments, programs, equipment, and practices to ensure compliance with regulations.",
+      "Designing and implementing workplace programs and procedures to control or prevent chemical, physical, and other hazards.",
+      "Raising awareness among employers and workers on ways to maintain a safe work environment.",
+      "Explaining how to use safety equipment and ensuring its proper use by workers.",
+      "Investigating accidents to determine their causes and ways to prevent recurrence.",
+      "Preparing written reports on the findings reached.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الحصول على أي من المسميات الوظيفية المشار لها في عمود التصنيف السعودي الموحد للمهن",
+      "فحص واختبار وتقييم بيئات العمل والبرامج والمعدات والممارسات لضمان امتثالها للوائح",
+      "تصميم وتنفيذ برامج وإجراءات في مكان العمل للسيطرة على المخاطر الكيميائية والفيزيائية وغيرها أو منعها.",
+      "توعية أصحاب العمل والعمال بسبل الحفاظ على سلامة بيئة العمل.",
+      "شرح كيفية استخدام معدات السلامة والتأكد من استخدامها بشكل صحيح من قبل العمال.",
+      "التحقيق في الحوادث لتحديد أسبابها وسبل منع تكرارها.",
+      "إعداد تقارير مكتوبة بالنتائج التي تم التوصل إليها.",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Diploma specializing in OSH",
+        "qualification_ar": "على الأقل دبلوم تخصص سلامة وصحة مهنية",
+        "experience_years": 1,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Diploma in a technical specialization",
+        "qualification_ar": "على الأقل دبلوم تخصص تقني",
+        "experience_years": 2,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "qualification_en": "At least a Diploma in a non-technical specialization",
+        "qualification_ar": "على الأقل دبلوم تخصص غير تقني",
+        "experience_years": 3,
+        "exam_required": true,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": "Accreditation fees do not include exam fees.",
+    "accreditation_note_ar": "رسوم الاعتماد لا تشمل على رسوم الاختبار",
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "According to the applied profession",
+    "related_authorities_ar": "حسب المهنة المتقدم عليها",
+    "category": "engineering",
+    "is_active": true
+  },
+  {
+    "id": "high-risk-professions",
+    "title_en": "Licenses for High-Risk Professions",
+    "title_ar": "تراخيص المهن ذات المخاطر العالية",
+    "classification_codes": [],
+    "privileges_en": [
+      "Holding any of the job titles according to the Saudi Standard Classification of Occupations.",
+      "Operating high-risk equipment safely, conducting periodic inspections, and ensuring periodic maintenance.",
+      "Complying with regulatory regulations and adhering to safety standards.",
+      "Implementing risk assessments and maintaining the required licenses and certificates.",
+      "Assisting in inspection and investigation of incidents, identifying risks, and reporting defects.",
+      "Participating in training and implementing measures to reduce workplace incidents.",
+      "Membership according to the title in the National Council for Occupational Safety and Health.",
+      "Participation in and attendance of events, projects, and initiatives organized by the Council."
+    ],
+    "privileges_ar": [
+      "الحصول على أي من المسميات الوظيفية وفق التصنيف السعودي الموحد للمهن",
+      "تشغيل المعدات عالية المخاطر بأمان، إجراء الفحوصات الدورية، وضمان الصيانة الدورية.",
+      "الامتثال للوائح التنظيمية والالتزام بمعايير السلامة،",
+      "تنفيذ تقييمات المخاطر، والحفاظ على التراخيص والشهادات اللازمة.",
+      "المساعدة في التفتيش والتحقيق في الحوادث وتحديد المخاطر والإبلاغ عن العيوب",
+      "المشاركة في التدريبات، وتنفيذ تدابير للحد من الحوادث في مكان العمل.",
+      "العضوية حسب المسمى في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة وحضور الفعاليات، مشاريع ومبادرات، التي يقيمها المجلس"
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "At least a Diploma in the applied specialization",
+        "qualification_ar": "على الأقل دبلوم في التخصص المتقدم عليه",
+        "experience_years": null,
+        "exam_required": true,
+        "cadres_required": false,
+        "direct_accreditation": false
+      }
+    ],
+    "accreditation_note_en": "Accreditation fees do not include exam fees.",
+    "accreditation_note_ar": "رسوم الاعتماد لا تشمل على رسوم الاختبار",
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "According to the applied profession",
+    "related_authorities_ar": "حسب المهنة المتقدم عليها",
+    "category": "inspection",
+    "is_active": true
+  }
+]

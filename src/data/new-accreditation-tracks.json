@@ -1,0 +1,302 @@
+[
+  {
+    "id": "osh-practitioner-b0",
+    "level": "B-0",
+    "title_en": "OSH Practitioner",
+    "title_ar": "ممارس السلامة والصحة المهنية",
+    "classification_codes": [
+      { "code": "325713", "title_en": "Occupational Safety and Security Technician", "title_ar": "فني أمن وسلامة مهنية" },
+      { "code": "325714", "title_en": "Occupational Health Technician", "title_ar": "فني صحة مهنية" },
+      { "code": "325715", "title_en": "Fire Fighting Technician", "title_ar": "فني مكافحة الحرائق" }
+    ],
+    "qualification_paths": [
+      {
+        "qualification_en": "Obtain Kawader OSH Practitioner Certificate",
+        "qualification_ar": "الحصول على شهادة كوادر السلامة والصحة المهنية مسار ممارس",
+        "experience_years": null,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "privileges_en": [
+      "Practice as Occupational Safety and Security Technician",
+      "Practice as Occupational Health Technician",
+      "Practice as Fire Fighting Technician",
+      "Membership in the National Council for Occupational Safety and Health",
+      "Participation in events, projects, and initiatives organized by the Council"
+    ],
+    "privileges_ar": [
+      "مزاولة مهنة فني أمن وسلامة مهنية",
+      "مزاولة مهنة فني صحة مهنية",
+      "مزاولة مهنة فني مكافحة الحرائق",
+      "العضوية في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة في الفعاليات والمشاريع والمبادرات التي يقيمها المجلس"
+    ],
+    "fee_amount": 400,
+    "validity_years": 3,
+    "related_authorities_en": "Ministry of Human Resources and Social Development - General Organization for Social Insurance - All Sectors",
+    "related_authorities_ar": "وزارة الموارد البشرية والتنمية الاجتماعية - المؤسسة العامة للتأمينات الاجتماعية - جميع القطاعات",
+    "category": "health",
+    "is_active": true,
+    "tier": "bronze",
+    "required_tracks": []
+  },
+  {
+    "id": "osh-senior-practitioner-b1",
+    "level": "B-1",
+    "title_en": "Senior OSH Practitioner",
+    "title_ar": "ممارس أول للسلامة والصحة المهنية",
+    "classification_codes": [
+      { "code": "325702", "title_en": "Environmental Protection Inspector", "title_ar": "مفتش حماية البيئة" },
+      { "code": "325703", "title_en": "Occupational Health and Safety Inspector", "title_ar": "مفتش صحة وسلامة مهنية" },
+      { "code": "325704", "title_en": "Product Safety Inspector", "title_ar": "مفتش سلامة المنتج" },
+      { "code": "325706", "title_en": "Occupational Safety Inspector", "title_ar": "مفتش سلامة مهنية" },
+      { "code": "325707", "title_en": "Oil and Gas Occupational Safety Inspector", "title_ar": "مفتش سلامة مهنية نفط وغاز" },
+      { "code": "325708", "title_en": "Chemical Hazards Occupational Safety Inspector", "title_ar": "مفتش سلامة مهنية أخطار كيميائية" },
+      { "code": "325709", "title_en": "Mechanical Hazards Occupational Safety Inspector", "title_ar": "مفتش سلامة مهنية أخطار ميكانيكية" }
+    ],
+    "qualification_paths": [
+      {
+        "path_id": 1,
+        "qualification_en": "At least Diploma in OSH specialization + 2 years proven experience + Kawader OSH Practitioner Certificate",
+        "qualification_ar": "دبلوم تخصص سلامة وصحة مهنية + 2 سنوات خبرة مثبتة + شهادة كوادر السلامة والصحة المهنية مسار ممارس",
+        "experience_years": 2,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "path_id": 2,
+        "qualification_en": "At least Technical Diploma + 3 years proven experience + Kawader OSH Practitioner Certificate",
+        "qualification_ar": "دبلوم تخصص تقني + 3 سنوات خبرة مثبتة + شهادة كوادر السلامة والصحة المهنية مسار ممارس",
+        "experience_years": 3,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "path_id": 3,
+        "qualification_en": "At least Non-Technical Diploma + 4 years proven experience + Exam Required",
+        "qualification_ar": "دبلوم تخصص غير تقني + 4 سنوات خبرة مثبتة + اختبار مطلوب",
+        "experience_years": 4,
+        "exam_required": true,
+        "cadres_required": false,
+        "direct_accreditation": false
+      }
+    ],
+    "privileges_en": [
+      "Practice as Environmental Protection Inspector",
+      "Practice as Occupational Health and Safety Inspector",
+      "Practice as Product Safety Inspector",
+      "Practice as Occupational Safety Inspector",
+      "Practice as Oil and Gas Occupational Safety Inspector",
+      "Practice as Chemical Hazards Occupational Safety Inspector",
+      "Practice as Mechanical Hazards Occupational Safety Inspector",
+      "Membership in the National Council for Occupational Safety and Health",
+      "Participation in events, projects, and initiatives organized by the Council"
+    ],
+    "privileges_ar": [
+      "مزاولة مهنة مفتش حماية البيئة",
+      "مزاولة مهنة مفتش صحة وسلامة مهنية",
+      "مزاولة مهنة مفتش سلامة المنتج",
+      "مزاولة مهنة مفتش سلامة مهنية",
+      "مزاولة مهنة مفتش سلامة مهنية نفط وغاز",
+      "مزاولة مهنة مفتش سلامة مهنية أخطار كيميائية",
+      "مزاولة مهنة مفتش سلامة مهنية أخطار ميكانيكية",
+      "العضوية في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة في الفعاليات والمشاريع والمبادرات التي يقيمها المجلس"
+    ],
+    "fee_amount": 450,
+    "validity_years": 3,
+    "related_authorities_en": "Ministry of Human Resources and Social Development - General Organization for Social Insurance - All Sectors",
+    "related_authorities_ar": "وزارة الموارد البشرية والتنمية الاجتماعية - المؤسسة العامة للتأمينات الاجتماعية - جميع القطاعات",
+    "category": "health",
+    "is_active": true,
+    "tier": "silver",
+    "required_tracks": ["osh-practitioner-b0"]
+  },
+  {
+    "id": "osh-second-practitioner-b2",
+    "level": "B-2",
+    "title_en": "OSH Second Practitioner",
+    "title_ar": "ممارس ثان للسلامة والصحة المهنية",
+    "classification_codes": [
+      { "code": "32570101", "title_en": "Assistant OSH Supervisor - Rank 5", "title_ar": "مشرف صحة وسلامة مهنية مساعد - مرتبة 5" },
+      { "code": "32570102", "title_en": "OSH Supervisor - Rank 6", "title_ar": "مشرف صحة وسلامة مهنية - مرتبة 6" },
+      { "code": "32570103", "title_en": "OSH Practitioner Supervisor - Rank 7", "title_ar": "مشرف صحة وسلامة مهنية ممارس - مرتبة 7" },
+      { "code": "325701", "title_en": "Senior OSH Practitioner Supervisor - Rank 8", "title_ar": "مشرف صحة وسلامة مهنية ممارس أول - مرتبة 8" },
+      { "code": "32570105", "title_en": "OSH Second Practitioner Supervisor - Rank 9", "title_ar": "مشرف صحة وسلامة مهنية ممارس ثاني - مرتبة 9" },
+      { "code": "32570106", "title_en": "Advanced Senior OSH Supervisor - Rank 10", "title_ar": "مشرف صحة وسلامة مهنية متقدم أول - مرتبة 10" },
+      { "code": "32570107", "title_en": "Advanced Senior OSH Supervisor - Rank 11", "title_ar": "مشرف صحة وسلامة مهنية متقدم أول - مرتبة 11" }
+    ],
+    "qualification_paths": [
+      {
+        "path_id": 1,
+        "qualification_en": "At least Diploma in OSH specialization + 2 years proven experience + Kawader OSH Professional Certificate",
+        "qualification_ar": "دبلوم تخصص سلامة وصحة مهنية + 2 سنوات خبرة مثبتة + شهادة كوادر السلامة والصحة المهنية مسار محترف",
+        "experience_years": 2,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "path_id": 2,
+        "qualification_en": "At least Technical Diploma + 3 years proven experience + Kawader OSH Professional Certificate",
+        "qualification_ar": "دبلوم تخصص تقني + 3 سنوات خبرة مثبتة + شهادة كوادر السلامة والصحة المهنية مسار محترف",
+        "experience_years": 3,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "path_id": 3,
+        "qualification_en": "At least Non-Technical Diploma + 4 years proven experience + Kawader OSH Professional Certificate + Exam Required",
+        "qualification_ar": "دبلوم تخصص غير تقني + 4 سنوات خبرة مثبتة + شهادة كوادر السلامة والصحة المهنية مسار محترف + اختبار مطلوب",
+        "experience_years": 4,
+        "exam_required": true,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "privileges_en": [
+      "Practice as Assistant OSH Supervisor (Rank 5)",
+      "Practice as OSH Supervisor (Rank 6)",
+      "Practice as OSH Practitioner Supervisor (Rank 7)",
+      "Practice as Senior OSH Practitioner Supervisor (Rank 8)",
+      "Practice as OSH Second Practitioner Supervisor (Rank 9)",
+      "Practice as Advanced Senior OSH Supervisor (Rank 10)",
+      "Practice as Advanced Senior OSH Supervisor (Rank 11)",
+      "Membership in the National Council for Occupational Safety and Health",
+      "Participation in events, projects, and initiatives organized by the Council"
+    ],
+    "privileges_ar": [
+      "مزاولة مهنة مشرف صحة وسلامة مهنية مساعد (مرتبة 5)",
+      "مزاولة مهنة مشرف صحة وسلامة مهنية (مرتبة 6)",
+      "مزاولة مهنة مشرف صحة وسلامة مهنية ممارس (مرتبة 7)",
+      "مزاولة مهنة مشرف صحة وسلامة مهنية ممارس أول (مرتبة 8)",
+      "مزاولة مهنة مشرف صحة وسلامة مهنية ممارس ثاني (مرتبة 9)",
+      "مزاولة مهنة مشرف صحة وسلامة مهنية متقدم أول (مرتبة 10)",
+      "مزاولة مهنة مشرف صحة وسلامة مهنية متقدم أول (مرتبة 11)",
+      "العضوية في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة في الفعاليات والمشاريع والمبادرات التي يقيمها المجلس"
+    ],
+    "fee_amount": 500,
+    "validity_years": 3,
+    "related_authorities_en": "Ministry of Human Resources and Social Development - General Organization for Social Insurance - All Sectors",
+    "related_authorities_ar": "وزارة الموارد البشرية والتنمية الاجتماعية - المؤسسة العامة للتأمينات الاجتماعية - جميع القطاعات",
+    "category": "health",
+    "is_active": true,
+    "tier": "gold",
+    "required_tracks": ["osh-practitioner-b0", "osh-senior-practitioner-b1"]
+  },
+  {
+    "id": "osh-third-practitioner-b3-diploma",
+    "level": "B-3",
+    "title_en": "OSH Third Practitioner (Diploma Path)",
+    "title_ar": "ممارس ثالث للسلامة والصحة المهنية (مسار الدبلوم)",
+    "classification_codes": [
+      { "code": "312203", "title_en": "Industrial Vocational Trainer", "title_ar": "مدرب مهني صناعي" }
+    ],
+    "qualification_paths": [
+      {
+        "path_id": 1,
+        "qualification_en": "At least Diploma in OSH specialization + 2 years proven experience + Kawader OSH Professional Certificate",
+        "qualification_ar": "دبلوم تخصص سلامة وصحة مهنية + 2 سنوات خبرة مثبتة + شهادة كوادر السلامة والصحة المهنية مسار محترف",
+        "experience_years": 2,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "path_id": 2,
+        "qualification_en": "At least Technical Diploma + 3 years proven experience + Kawader OSH Professional Certificate",
+        "qualification_ar": "دبلوم تخصص تقني + 3 سنوات خبرة مثبتة + شهادة كوادر السلامة والصحة المهنية مسار محترف",
+        "experience_years": 3,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "path_id": 3,
+        "qualification_en": "At least Non-Technical Diploma + 4 years proven experience + Kawader OSH Professional Certificate + Exam Required",
+        "qualification_ar": "دبلوم تخصص غير تقني + 4 سنوات خبرة مثبتة + شهادة كوادر السلامة والصحة المهنية مسار محترف + اختبار مطلوب",
+        "experience_years": 4,
+        "exam_required": true,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "privileges_en": [
+      "Practice as Industrial Vocational Trainer",
+      "Membership in the National Council for Occupational Safety and Health",
+      "Participation in events, projects, and initiatives organized by the Council"
+    ],
+    "privileges_ar": [
+      "مزاولة مهنة مدرب مهني صناعي",
+      "العضوية في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة في الفعاليات والمشاريع والمبادرات التي يقيمها المجلس"
+    ],
+    "fee_amount": 550,
+    "validity_years": 3,
+    "related_authorities_en": "Ministry of Human Resources and Social Development - Technical and Vocational Training Corporation - All Sectors",
+    "related_authorities_ar": "وزارة الموارد البشرية والتنمية الاجتماعية - المؤسسة العامة للتدريب التقني والمهني - جميع القطاعات",
+    "category": "training",
+    "is_active": true,
+    "tier": "platinum",
+    "required_tracks": ["osh-practitioner-b0", "osh-senior-practitioner-b1", "osh-second-practitioner-b2"]
+  },
+  {
+    "id": "osh-third-practitioner-b3-bachelor",
+    "level": "B-3",
+    "title_en": "OSH Third Practitioner (Bachelor Path)",
+    "title_ar": "ممارس ثالث للسلامة والصحة المهنية (مسار البكالوريوس)",
+    "classification_codes": [
+      { "code": "331501", "title_en": "Accident Inspector", "title_ar": "مفتش حوادث" },
+      { "code": "331401", "title_en": "Actuarial Technician", "title_ar": "فني اكتواري" },
+      { "code": "331402", "title_en": "Actuarial Assistant", "title_ar": "مساعد اكتواري" }
+    ],
+    "qualification_paths": [
+      {
+        "path_id": 1,
+        "qualification_en": "At least Bachelor in OSH specialization + 1 year proven experience + Kawader OSH Professional Certificate",
+        "qualification_ar": "بكالوريوس تخصص سلامة وصحة مهنية + 1 سنة خبرة مثبتة + شهادة كوادر السلامة والصحة المهنية مسار محترف",
+        "experience_years": 1,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      },
+      {
+        "path_id": 2,
+        "qualification_en": "At least Bachelor in Technical specialization + 2 years proven experience + Kawader OSH Professional Certificate",
+        "qualification_ar": "بكالوريوس تخصص تقني + 2 سنوات خبرة مثبتة + شهادة كوادر السلامة والصحة المهنية مسار محترف",
+        "experience_years": 2,
+        "exam_required": false,
+        "cadres_required": true,
+        "direct_accreditation": false
+      }
+    ],
+    "privileges_en": [
+      "Practice as Accident Inspector",
+      "Practice as Actuarial Technician",
+      "Practice as Actuarial Assistant",
+      "Membership in the National Council for Occupational Safety and Health",
+      "Participation in events, projects, and initiatives organized by the Council"
+    ],
+    "privileges_ar": [
+      "مزاولة مهنة مفتش حوادث",
+      "مزاولة مهنة فني اكتواري",
+      "مزاولة مهنة مساعد اكتواري",
+      "العضوية في المجلس الوطني للسلامة والصحة المهنية",
+      "المشاركة في الفعاليات والمشاريع والمبادرات التي يقيمها المجلس"
+    ],
+    "fee_amount": 550,
+    "validity_years": 3,
+    "related_authorities_en": "Ministry of Human Resources and Social Development - General Organization for Social Insurance - All Sectors",
+    "related_authorities_ar": "وزارة الموارد البشرية والتنمية الاجتماعية - المؤسسة العامة للتأمينات الاجتماعية - جميع القطاعات",
+    "category": "inspection",
+    "is_active": true,
+    "tier": "platinum",
+    "required_tracks": ["osh-practitioner-b0", "osh-senior-practitioner-b1", "osh-second-practitioner-b2"]
+  }
+]
